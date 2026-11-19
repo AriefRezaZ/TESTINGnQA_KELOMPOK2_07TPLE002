@@ -4,22 +4,22 @@
 | ------ | --------------------------- | --------- | ---------------- | ----------- |
 | 1      | Login / Logout              | ✓         | ✓                | ✓           |
 | 2      | Melihat Dashboard Statistik | \-        | ✓                | ✓           |
-|        | Mengubah Profil             | ✓         | ✓                | ✓           |
-| 3      | Melihat Calendar            | ✓         | \-               | ✓           |
-| 4      | Melihat Ticket Board        | ✓         | \-               | ✓           |
-| 5      | Membuat Ticket              | \-        | ✓                | \-          |
-| 6      | Menerima Permohonan Ticket  | ✓         | \-               | ✓           |
-| 7      | Mengelola setup aplikasi    | \-        | \-               | ✓           |
-| 8      | Mengelola akun User         | \-        | \-               | ✓           |
+| 3       | Mengubah Profil             | ✓         | ✓                | ✓           |
+| 4      | Melihat Calendar            | ✓         | \-               | ✓           |
+| 5      | Melihat Ticket Board        | ✓         | \-               | ✓           |
+| 6      | Membuat Ticket              | \-        | ✓                | \-          |
+| 7      | Menerima Permohonan Ticket  | ✓         | \-               | ✓           |
+| 8      | Mengelola setup aplikasi    | \-        | \-               | ✓           |
+| 9      | Mengelola akun User         | \-        | \-               | ✓           |
 | 10     | Mengubah SLA                | \-        | \-               | ✓           |
 | 11     | Mengupdate Status Ticket    | ✓         | \-               | \-          |
-|        | Melihat Status Ticket       | ✓         | ✓                | ✓           |
-| 12     | Membuat dan Update Article  | ✓         | \-               | \-          |
-| 13     | Melihat Article             | ✓         | ✓                | ✓           |
-| 14     | Melihat Knowledge Base      | ✓         | ✓                | ✓           |
-| 15     | Membuat Rating dan Feedback | \-        | ✓                | \-          |
-| 16     | Melihat rating dan Feedback | ✓         | ✓                |             |
-| 17     | Menerima notifikasi         | ✓         | ✓                | ✓           |
+| 12      | Melihat Status Ticket       | ✓         | ✓                | ✓           |
+| 13     | Membuat dan Update Article  | ✓         | \-               | \-          |
+| 14     | Melihat Article             | ✓         | ✓                | ✓           |
+| 15     | Melihat Knowledge Base      | ✓         | ✓                | ✓           |
+| 16     | Membuat Rating dan Feedback | \-        | ✓                | \-          |
+| 17     | Melihat rating dan Feedback | ✓         | ✓                |             |
+| 18     | Menerima notifikasi         | ✓         | ✓                | ✓           |
 
 **Use Case**
 
