@@ -51,10 +51,10 @@ Standar tersebut digunakan sebagai referensi dalam penyusunan proses pengujian, 
 ## Tim Penguji
 
 Proyek ini disusun oleh Kelompok 2 sebagai bagian dari kegiatan Software Testing dan Quality Assurance untuk mengevaluasi kualitas website Continuum, yang terdiri dari :
-1. Amri Hamzah
-2. Anggoro Riski
-3. Arief Reza Zakaria
-4. Asri Sukma Pratiwi
+1. Amri Hamzah - 231011400058
+2. Anggoro Riski - 231011400059
+3. Arief Reza Zakaria - 231011401693
+4. Asri Sukma Pratiwi - 231011400096
 
 ## Kontribusi dan Dokumentasi
 
