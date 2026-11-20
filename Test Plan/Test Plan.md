@@ -102,9 +102,9 @@ Tools yang digunakan dalam pelaksanaan pengujian:
 | **Pelaksana**      | **Tanggung Jawab**                                                                                                                                                    |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Asri Sukma Pratiwi | Menyusun Use Case, Test Plan, Test Scenario, dan UAT Test Scenario; mengoordinasikan pelaksanaan UAT serta mendokumentasikan keseluruhan temuan dalam proses Testing. |
-| Arief Reza Zakaria | Menyusun Flowchart dan Performance Test Case serta menjalankan Performance Testing dan Load Testing.                                                                  |
-| Anggoro Riski      | Menyusun Automation Test Case dan menjalankan Automation Testing (White Box).                                                                                         |
-| Amri Hamzah        | Menyusun Test Case dan menjalankan Manual Testing (Functional Testing).                                                                                               |
+| Arief Reza Zakaria | Menyusun Flowchart dan Performance Test Case, menjalankan Performance Testing dan Load Testing, dan Test Evidence untuk Automation Testing.                                                                   |
+| Anggoro Riski      | Menyusun Automation Test Case, menjalankan Automation Testing (White Box) dan Test Evidence untuk Automation Testing.                                                                                      |
+| Amri Hamzah        | Menyusun Test Case, menjalankan Manual Testing (Functional Testing) dan Test Evidence untuk Manual Testing.                                                                                               |
 
 ### 8. Test Schedule
 
@@ -165,11 +165,11 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 2. Test Scenario
 3. Test Case
 4. Automation Test Script
-5. Test Execution Record
+5. Test Execution Record (Automation dan Manual Testing)
 6. Test Evidence
-7. Code Coverage Report
-8. Performance Testing Report
-9. Load Testing Report
+7. Performance Testing Report
+8. Load Testing Report
+9. UAT Result / UAT Report
 10. Test Report
 
 Seluruh dokumen dan hasil pengujian disimpan dalam repository GitHub sebagai dokumentasi pelaksanaan Software Testing pada Support Ticketing System.
