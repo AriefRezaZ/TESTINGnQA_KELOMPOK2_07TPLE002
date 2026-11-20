@@ -20,8 +20,8 @@ Proyek ini bertujuan untuk mengevaluasi kualitas website melalui beberapa jenis 
 
 Pengujian perangkat lunak dalam proyek ini mencakup beberapa jenis pengujian berikut:
 
-- **Manual Functional Testing (black-box Testing)**: Menguji fungsionalitas dan alur penggunaan aplikasi berdasarkan kebutuhan serta skenario pengujian yang telah ditentukan.
-- **Automation Testing (White-box Testing)**: Menguji logika dan struktur internal kode program menggunakan PHPUnit.
+- **Manual Testing (black-box Testing)**: Pengujian dilakukan secara langsung melalui aplikasi berdasarkan Test Scenario dan Test Case.
+- **Automation Testing (White-box Testing)**: Pengujian dilakukan menggunakan test script secara otomatis dengan teknik White Box Testing untuk memeriksa alur logika, kondisi, dan percabangan pada source code.
 - **Performance Testing**: Mengevaluasi kinerja aplikasi, khususnya waktu respons (response time).
 - **Load Testing**: Menguji kemampuan aplikasi dalam menangani sejumlah pengguna yang mengakses sistem secara bersamaan.
 - **User Acceptance Testing (UAT):** Menguji penerimaan aplikasi oleh pengguna untuk memastikan fitur dan alur sistem telah sesuai dengan kebutuhan pengguna.
