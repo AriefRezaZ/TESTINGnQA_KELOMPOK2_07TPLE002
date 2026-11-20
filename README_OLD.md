@@ -31,15 +31,6 @@ Proyek ini mengacu pada beberapa standar internasional terkait pengujian dan kua
 - ISO/IEC/IEEE 29119 – Software Testing.
 - ISO/IEC 25010 – Software Product Quality Model.
 
-## Jadwal Pelaksanaan
-
-| Minggu | Kegiatan |
-|---|---|
-| Minggu 1 | Persiapan dan Dokumentasi |
-| Minggu 2 | White-box Testing |
-| Minggu 3 | Black-box Testing |
-| Minggu 4 | Performance Testing dan UAT |
-
 ## Aplikasi yang Diuji
 
 | Informasi | Keterangan |
