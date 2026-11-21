@@ -167,9 +167,8 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 4. Automation Test Script
 5. Test Execution Record (Automation dan Manual Testing)
 6. Test Evidence
-7. Performance Testing Report
-8. Load Testing Report
-9. UAT Result / UAT Report
-10. Test Report
+7. UAT Result & Report
+8. Regression Testing Record
+9. Test Report
 
 Seluruh dokumen dan hasil pengujian disimpan dalam repository GitHub sebagai dokumentasi pelaksanaan Software Testing pada Support Ticketing System.
