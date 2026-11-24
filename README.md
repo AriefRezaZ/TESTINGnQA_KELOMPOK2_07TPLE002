@@ -39,17 +39,17 @@ Pengujian perangkat lunak dalam proyek ini mencakup beberapa jenis pengujian ber
 
 Proyek ini mengacu pada beberapa standar internasional terkait pengujian dan kualitas perangkat lunak:
 
-- [ISO/IEC/IEEE 29119-5 : 2024](https://standards.ieee.org/ieee/29119-5/11042/) – Software and systems engineering — Software testing — Keyword-driven testing
-- [ISO/IEC 25002 : 2024](https://www.iso.org/standard/78175.html) – Systems and software - engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model overview and usage
-- [IEEE Std 730™-2026](https://standards.ieee.org/ieee/730/10854/) - IEEE Standard for Software, Quality Assurance Processes
-- [IEEE Std 1012™-2024](https://standards.ieee.org/ieee/1012/7324/) - IEEE Standard for System, Software, and Hardware Verification and Validation
-- [IEEE Std 3407™-2025](https://standards.ieee.org/ieee/3407/11396/) - IEEE Standard for End-to-End, Software Testing Automation Tools
+- [ISO/IEC/IEEE 29119-5 : 2024](https://standards.ieee.org/ieee/29119-5/11042/) : Software and systems engineering — Software testing — Keyword-driven testing
+- [ISO/IEC 25002 : 2024](https://www.iso.org/standard/78175.html) : Systems and software - engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model overview and usage
+- [IEEE Std 730™-2026](https://standards.ieee.org/ieee/730/10854/) : IEEE Standard for Software, Quality Assurance Processes
+- [IEEE Std 1012™-2024](https://standards.ieee.org/ieee/1012/7324/) : IEEE Standard for System, Software, and Hardware Verification and Validation
+- [IEEE Std 3407™-2025](https://standards.ieee.org/ieee/3407/11396/) : IEEE Standard for End-to-End, Software Testing Automation Tools
 
 Standar tersebut digunakan sebagai referensi dalam penyusunan proses pengujian, dokumentasi, serta evaluasi kualitas perangkat lunak. Proyek ini bukan merupakan proses sertifikasi ISO.
 
 ## Tim Penguji
 
-Proyek ini disusun oleh Kelompok 2 sebagai bagian dari kegiatan Software Testing dan Quality Assurance untuk mengevaluasi kualitas website Continuum, yang terdiri dari :
+Proyek ini disusun oleh **Kelompok 2** Kelas **07TPLE002** sebagai bagian dari kegiatan Software Testing dan Quality Assurance untuk mengevaluasi kualitas website, yang terdiri dari :
 1. Amri Hamzah - 231011400058
 2. Anggoro Riski - 231011400059
 3. Arief Reza Zakaria - 231011401693
