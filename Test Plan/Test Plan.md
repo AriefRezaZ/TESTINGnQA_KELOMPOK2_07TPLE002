@@ -163,12 +163,15 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 
 1. Test Plan
 2. Test Scenario
-3. Test Case
+3. Test Documentation (test case, test execution, test result dan test evidence) yang terdiri dari:
+
+   - [Dokumentasi White-Box Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20Automation%20Testing%20(whitebox).md)
+   - [Dokumentasi Black-Box Testing]
+   - [Dokumentasi Performa & Load Testing]
+   - [Dokumentasi UAT]
+   
 4. Automation Test Script
-5. Test Execution Record (Automation dan Manual Testing)
-6. Test Evidence
-7. UAT Result & Report
-8. Regression Testing Record
-9. Test Report
+5. Regression Testing Record
+6. Test Report
 
 Seluruh dokumen dan hasil pengujian disimpan dalam repository GitHub sebagai dokumentasi pelaksanaan Software Testing pada Support Ticketing System.
