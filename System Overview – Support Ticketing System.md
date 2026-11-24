@@ -12,7 +12,7 @@
 
 ## 2. Pendahuluan
 
-Support Ticketing System merupakan aplikasi berbasis web yang digunakan untuk mendukung pengelolaan layanan bantuan teknis (IT Support), manajemen proyek implementasi, serta pencatatan inventaris aset IT. Aplikasi ini menyediakan dua antarmuka panel terpisah yang disesuaikan dengan peran pengguna, yaitu **Panel Admin** untuk tim internal/teknisi dan **Portal Client** untuk pelanggan/klien.
+Support Ticketing System merupakan aplikasi berbasis web yang digunakan untuk mendukung pengelolaan layanan bantuan teknis (IT Support), mulai dari pencatatan permohonan bantuan, pengelolaan Ticket, penugasan Staff, hingga pemantauan status penyelesaian Ticket. Aplikasi ini menyediakan dua antarmuka utama yang disesuaikan dengan peran pengguna, yaitu Panel Admin untuk tim internal yang terdiri dari Manager dan Staff, serta Portal Client untuk pelanggan atau klien dalam mengajukan permohonan bantuan dan memantau status Ticket.
 
 Dokumen ini disusun dari perspektif Software Quality Assurance (QA) untuk memberikan pemahaman awal mengenai sistem yang akan diuji. Informasi dalam dokumen ini menjadi landasan untuk menentukan ruang lingkup pengujian, mengidentifikasi kebutuhan sistem, menyusun strategi pengujian, dan merancang test scenario serta test case.
 
