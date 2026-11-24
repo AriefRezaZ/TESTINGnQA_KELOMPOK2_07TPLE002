@@ -10,135 +10,93 @@
 | Bahasa Pemrograman | PHP |
 | Tujuan Dokumen | Memberikan gambaran umum sistem sebagai dasar aktivitas Software Testing dan Quality Assurance |
 
-## 2. Pendahuluan
-
+1. Deskripsi Sistem
 Support Ticketing System merupakan aplikasi berbasis web yang digunakan untuk mendukung pengelolaan layanan bantuan teknis (IT Support), mulai dari pencatatan permohonan bantuan, pengelolaan Ticket, penugasan Staff, hingga pemantauan status penyelesaian Ticket. Aplikasi ini menyediakan dua antarmuka utama yang disesuaikan dengan peran pengguna, yaitu Panel Admin untuk tim internal yang terdiri dari Manager dan Staff, serta Portal Client untuk pelanggan atau klien dalam mengajukan permohonan bantuan dan memantau status Ticket.
-
-Dokumen ini disusun dari perspektif Software Quality Assurance (QA) untuk memberikan pemahaman awal mengenai sistem yang akan diuji. Informasi dalam dokumen ini menjadi landasan untuk menentukan ruang lingkup pengujian, mengidentifikasi kebutuhan sistem, menyusun strategi pengujian, dan merancang test scenario serta test case.
-
-## 3. Tujuan Aplikasi
-
+2. Tujuan Aplikasi
 Berdasarkan fitur yang tersedia pada sistem, Support Ticketing System ditujukan untuk mendukung pengelolaan layanan bantuan teknis (IT Support) secara terpusat. Aktivitas yang didukung meliputi:
+•	Pengajuan permohonan bantuan teknis (Ticket) oleh Client.
+•	Pemantauan status dan perkembangan Ticket oleh Client dan tim internal.
+•	Pengelolaan Ticket oleh Staff, termasuk penerimaan permohonan dan pembaruan status Ticket.
+•	Pengelolaan penugasan Staff dan penentuan SLA oleh Manager.
+•	Penyajian Dashboard dan statistik Ticket untuk membantu Manager memantau aktivitas layanan.
+•	Pemberian Rating dan Feedback oleh Client terhadap layanan yang diterima.
+3. Role Pengguna
+Support Ticketing System memiliki tiga role pengguna dengan hak akses yang berbeda, yaitu:
+No.	Role	Deskripsi
+1	Manager	Pengguna dari tim internal yang memiliki kewenangan untuk mengelola konfigurasi aplikasi, akun User, penugasan Ticket, SLA, serta memantau aktivitas layanan.
+2	Staff	Pengguna dari tim internal yang bertugas menangani Ticket, menerima permohonan bantuan, memperbarui status Ticket, serta mengelola Article.
+3	Client	Pengguna dari pihak pelanggan atau klien yang dapat mengajukan Ticket, memantau status penyelesaian, serta memberikan Rating dan Feedback.
 
-* Pengajuan permohonan bantuan teknis (Ticket) oleh Client.
-* Pemantauan status dan perkembangan Ticket oleh Client dan tim internal.
-* Pengelolaan Ticket oleh Staff, termasuk penerimaan permohonan dan pembaruan status Ticket.
-* Pengelolaan penugasan Staff dan penentuan SLA oleh Manager.
-* Penyajian Dashboard dan statistik Ticket untuk membantu Manager memantau aktivitas layanan.
-* Pemberian Rating dan Feedback oleh Client terhadap layanan yang diterima.
+4. Fitur Sistem
+Fitur sistem dikelompokkan berdasarkan role pengguna. Daftar berikut disusun mengikuti pembagian fitur dan hak akses pada matriks yang menjadi acuan.
+4.1 Fitur untuk Manager
+No.	Fitur	Deskripsi
+1	Login / Logout	Memungkinkan Manager masuk dan keluar dari sistem menggunakan akun yang terdaftar.
+2	Melihat Dashboard dan Statistik	Menampilkan ringkasan dan statistik Ticket, seperti jumlah Open, Ongoing, Testing, dan Done Tickets, serta grafik Ticket.
+3	Mengubah Profil	Memungkinkan Manager melihat dan memperbarui informasi profil akun.
+4	Melihat Calendar	Menampilkan informasi aktivitas atau jadwal melalui kalender.
+5	Melihat Ticket Board / List Ticket	Menampilkan daftar Ticket yang tercatat dalam sistem.
+6	Menerima Permohonan Ticket	Memungkinkan Manager memproses permohonan Ticket yang diajukan Client.
+7	Mengelola Setup Aplikasi	Memungkinkan Manager mengelola pengaturan aplikasi.
+8	Mengelola Akun User	Memungkinkan Manager mengelola akun pengguna sistem.
+9	Mengubah SLA	Memungkinkan Manager menentukan atau memperbarui SLA dalam proses penugasan Staff.
+10	Melihat Status Ticket	Memungkinkan Manager memantau status dan perkembangan Ticket.
+11	Melihat Article	Memungkinkan Manager melihat Article yang tersedia dalam sistem.
+12	Melihat Knowledge Base	Memungkinkan Manager mengakses informasi pada Knowledge Base.
+13	Melihat Rating dan Feedback	Memungkinkan Manager melihat penilaian dan masukan yang diberikan Client.
+14	Menerima Notifikasi	Memungkinkan Manager menerima pemberitahuan terkait aktivitas dalam sistem.
 
-## 4. Gambaran Umum Fitur
+4.2 Fitur untuk Staff
+No.	Fitur	Deskripsi
+1	Login / Logout	Memungkinkan Staff masuk dan keluar dari sistem menggunakan akun yang terdaftar.
+2	Mengubah Profil	Memungkinkan Staff melihat dan memperbarui informasi profil akun.
+3	Melihat Calendar	Menampilkan informasi aktivitas atau jadwal melalui kalender.
+4	Melihat Ticket Board / List Ticket	Menampilkan daftar Ticket yang tersedia untuk ditangani.
+5	Menerima Permohonan Ticket	Memungkinkan Staff menerima permohonan Ticket untuk ditangani.
+6	Mengupdate Status Ticket	Memungkinkan Staff memperbarui status Ticket sesuai perkembangan penanganan.
+7	Melihat Status Ticket	Memungkinkan Staff melihat status dan perkembangan Ticket.
+8	Membuat dan Update Article	Memungkinkan Staff membuat Article baru dan memperbarui Article yang tersedia.
+9	Melihat Article	Memungkinkan Staff melihat Article yang tersedia dalam sistem.
+10	Melihat Knowledge Base	Memungkinkan Staff mengakses informasi pada Knowledge Base.
+11	Melihat Rating dan Feedback	Memungkinkan Staff melihat penilaian dan masukan yang diberikan Client.
+12	Menerima Notifikasi	Memungkinkan Staff menerima pemberitahuan terkait aktivitas dalam sistem.
 
-Berdasarkan modul dan halaman yang tersedia pada aplikasi, fitur Support Ticketing System dapat dikelompokkan sebagai berikut:
+4.3 Fitur untuk Client
+No.	Fitur	Deskripsi
+1	Login / Logout	Memungkinkan Client masuk dan keluar dari sistem menggunakan akun yang terdaftar.
+2	Melihat Dashboard dan Statistik	Menampilkan ringkasan aktivitas Ticket Client melalui grafik Ticket.
+3	Mengubah Profil	Memungkinkan Client melihat dan memperbarui informasi profil akun.
+4	Membuat Ticket	Memungkinkan Client mengajukan permohonan bantuan teknis melalui formulir Ticket.
+5	Melihat Status Ticket	Memungkinkan Client memantau status dan perkembangan Ticket yang telah diajukan.
+6	Melihat Article	Memungkinkan Client melihat Article yang tersedia dalam sistem.
+7	Melihat Knowledge Base	Memungkinkan Client mengakses informasi pada Knowledge Base.
+8	Membuat Rating dan Feedback	Memungkinkan Client memberikan penilaian dan masukan terhadap layanan yang diterima.
+9	Menerima Notifikasi	Memungkinkan Client menerima pemberitahuan terkait aktivitas Ticket.
 
-| No. | Modul | Deskripsi |
-|---:|---|---|
-| 1 | Authentication & Authorization | Menyediakan fungsi login, logout, pembatasan percobaan login (*rate limiting*), validasi status aktif pengguna, serta pemisahan hak akses panel antara tim internal dan klien. |
-| 2 | Dashboard & Analytics | Menyediakan ringkasan statistik tiket, grafik performa teknisi, grafik rating, serta distribusi tiket berdasarkan kategori dan prioritas. |
-| 3 | Manajemen Tiket (Support) | Menyediakan fungsi pembuatan, pembaruan, penugasan teknisi penanggung jawab (PIC), komentar, lampiran file, tanda tangan digital, serta tampilan papan Kanban tiket. |
-| 4 | Manajemen Implementasi | Menyediakan fungsi pencatatan tugas implementasi proyek, komentar, lampiran, serta tampilan papan progres implementasi. |
-| 5 | Kalender Jadwal | Menyediakan tampilan kalender interaktif untuk memantau jadwal tiket dan implementasi proyek. |
-| 6 | Manajemen Aset IT | Menyediakan fungsi CRUD, import, dan export data inventaris aset IT dan perangkat laptop. |
-| 7 | Knowledge Base (Artikel & FAQ) | Menyediakan pengelolaan artikel panduan di sisi Admin dan halaman FAQ yang dapat diakses klien di Portal. |
-| 8 | Ticket Rating & Notifikasi | Menyediakan halaman penilaian kualitas penyelesaian tiket oleh klien serta notifikasi pembaruan status tiket. |
-| 9 | Setup & Master Data | Menyediakan pengelolaan data Klien, Departemen, Kategori, Prioritas, Status, urutan nomor tiket otomatis, serta manajemen Pengguna dan Hak Akses. |
+5. Ringkasan Hak Akses
+Tabel berikut merangkum pembagian hak akses fitur berdasarkan masing-masing role pengguna.
+No.	Fitur	Manager	Staff	Client
+1	Login / Logout	✓	✓	✓
+2	Melihat Dashboard dan Statistik	✓	–	✓
+3	Mengubah Profil	✓	✓	✓
+4	Melihat Calendar	✓	✓	–
+5	Melihat Ticket Board / List Ticket	✓	✓	–
+6	Membuat Ticket	–	–	✓
+7	Menerima Permohonan Ticket	✓	✓	–
+8	Mengelola Setup Aplikasi	✓	–	–
+9	Mengelola Akun User	✓	–	–
+10	Mengubah SLA	✓	–	–
+11	Mengupdate Status Ticket	–	✓	–
+12	Melihat Status Ticket	✓	✓	✓
+13	Membuat dan Update Article	–	✓	–
+14	Melihat Article	✓	✓	✓
+15	Melihat Knowledge Base	✓	✓	✓
+16	Membuat Rating dan Feedback	–	–	✓
+17	Melihat Rating dan Feedback	✓	✓	–
+18	Menerima Notifikasi	✓	✓	✓
 
-## 5. Pengguna Sistem
-
-Berdasarkan pembagian hak akses dan panel antarmuka, sistem membagi pengguna menjadi dua tipe utama:
-
-| Aktor | Gambaran Peran |
-|---|---|
-| Employee / Admin | Tim internal atau teknisi yang memiliki akses ke Panel Admin untuk mengelola tiket masuk, mengatur penugasan PIC, mengelola proyek implementasi, mencatat aset IT, mengatur master data, dan memantau laporan/grafik kinerja. |
-| Client | Pelanggan atau perwakilan instansi klien yang mengakses Portal Client untuk membuat tiket keluhan baru, mengunggah lampiran, memantau status tiket miliknya, membaca FAQ, dan memberikan rating layanan. |
-
-## 6. Gambaran Teknologi dan Struktur Aplikasi
-
-Berdasarkan arsitektur aplikasi, sistem dibangun menggunakan framework Laravel dengan ekosistem Filament dan Livewire untuk antarmuka interaktif. Pemisahan komponen fungsional utama aplikasi meliputi:
-
-- **Manajemen Panel & Akses:** Pemisahan konfigurasi tampilan, tema, dan autentikasi untuk Panel Admin serta Portal Client.
-- **Manajemen Sumber Daya & Data Utama:** Pengelolaan antarmuka CRUD, formulir, tabel, dan relasi data untuk tiket, implementasi, pengguna, artikel, aset IT, serta master data.
-- **Halaman Kustom & Analitik:** Penyediaan papan Kanban interaktif, kalender jadwal, serta grafik statistik performa layanan.
-- **Lapisan Validasi & Otorisasi:** Pemeriksaan peran pengguna dan status aktif akun sebelum mengakses halaman terproteksi.
-- **Pengelolaan Basis Data & Pengujian:** Struktur penyimpanan relasional serta rangkaian pengujian otomatis berbasis PHPUnit.
-
-**Informasi teknologi yang perlu diperhatikan dalam pengujian:**
-- Aplikasi menggunakan framework **Laravel** dengan komponen antarmuka dinamis berbasis **Filament** dan **Livewire**.
-- Pada lingkungan pengujian otomatis, sistem menggunakan basis data terisolasi di memori agar tidak memengaruhi data operasional utama.
-- Detail konfigurasi basis data, versi lingkungan server, serta cakupan pengujian otomatis akan disesuaikan selama proses verifikasi QA berlangsung.
-
-## 7. Alur Proses Program
-
-Bagian ini menjelaskan urutan proses utama Support Ticketing System secara bertahap berdasarkan alur kerja antara Client dan Employee/Admin.
-
-### 7.1 Proses Login dan Logout
-
-1. Pengguna membuka halaman login aplikasi sesuai perannya (Panel Admin untuk tim internal atau Portal Client untuk pelanggan).
-2. Sistem menampilkan formulir autentikasi.
-3. Pengguna memasukkan email dan password lalu menekan tombol login.
-4. Sistem memvalidasi kredensial, batas percobaan login (*rate limiting*), status aktif akun, serta peran pengguna.
-5. Jika valid, sistem mengarahkan pengguna ke dashboard panel masing-masing.
-6. Jika tidak valid atau akun berstatus non-aktif, sistem menolak akses dan menampilkan pesan kesalahan.
-7. Ketika selesai menggunakan aplikasi, pengguna memilih menu logout dan sistem menghapus sesi serta mengarahkan kembali ke halaman login.
-
-### 7.2 Proses Pengajuan Tiket oleh Client
-
-1. Client login ke Portal Client.
-2. Client membuka menu tiket dan memilih fungsi buat tiket baru.
-3. Client mengisi subjek, kategori masalah, prioritas, deskripsi keluhan, serta mengunggah lampiran pendukung jika diperlukan.
-4. Sistem menghasilkan nomor tiket otomatis dan menyimpan tiket dengan status awal default.
-5. Client dapat memantau riwayat aktivitas, berkomunikasi melalui kolom komentar, serta melihat pembaruan status tiket secara berkala.
-
-### 7.3 Proses Penanganan dan Penyelesaian Tiket oleh Employee
-
-1. Employee login ke Panel Admin.
-2. Employee meninjau tiket baru melalui daftar tabel tiket atau tampilan papan Kanban tiket.
-3. Employee menetapkan teknisi penanggung jawab (PIC), memperbarui prioritas, atau mengubah status penanganan tiket.
-4. Sistem mengirimkan notifikasi pembaruan status kepada pihak terkait.
-5. Teknisi mencatat aktivitas pengerjaan, menambahkan komentar, dan melampirkan bukti tanda tangan digital apabila penyelesaian tiket memerlukan verifikasi.
-6. Setelah status tiket diubah menjadi selesai, Client dapat memberikan penilaian dan ulasan melalui halaman penilaian tiket di Portal Client.
-
-### 7.4 Proses Pengelolaan Proyek Implementasi
-
-1. Employee membuka menu implementasi atau papan progres implementasi.
-2. Employee membuat data implementasi baru beserta rincian tugas, jadwal pelaksanaan, dan tim PIC yang terlibat.
-3. Progres setiap tahapan implementasi dipantau melalui papan Kanban maupun kalender kerja.
-4. Tim dapat mendokumentasikan catatan progres melalui komentar dan lampiran file hingga implementasi selesai.
-
-### 7.5 Proses Pengelolaan Aset IT
-
-1. Employee membuka menu pengelolaan aset IT (inventaris aset IT maupun perangkat laptop).
-2. Sistem menampilkan daftar inventaris perangkat IT beserta spesifikasi dan status penggunaannya.
-3. Employee dapat menambahkan data aset baru secara manual maupun mengimpor data secara massal menggunakan fitur import.
-4. Employee dapat memperbarui informasi aset atau mengekspor laporan inventaris ke dalam format file melalui fitur export.
-
-### 7.6 Proses Pengelolaan Knowledge Base & Setup Master Data
-
-1. Employee mengelola artikel panduan teknis melalui menu artikel agar dapat diakses sebagai referensi FAQ oleh klien di Portal.
-2. Employee mengatur konfigurasi operasional sistem melalui menu pengaturan master data, meliputi data klien, departemen, kategori, prioritas, status, serta format penomoran tiket otomatis.
-3. Employee mengelola akun pengguna dan penugasan peran melalui menu manajemen pengguna dan hak akses.
-
-### 7.7 Proses Pemantauan Dashboard dan Analitik
-
-1. Pengguna berhasil login ke panel yang sesuai dengan perannya.
-2. Sistem menampilkan halaman Dashboard berisi ringkasan jumlah tiket berdasarkan status.
-3. Pada Panel Admin, sistem menampilkan grafik tren tiket, distribusi kategori dan prioritas, serta grafik kinerja dan rating teknisi.
-
-## 8. Konteks Pengujian QA
-
-Dari perspektif QA, Support Ticketing System akan dievaluasi berdasarkan fitur dan karakteristik kualitas yang relevan dengan ruang lingkup proyek.
-
-Aktivitas pengujian yang direncanakan dalam proyek ini meliputi:
-
-- **White-box Testing:** Unit Testing dan Integration Testing menggunakan **PHPUnit** untuk memeriksa logika internal, aturan otorisasi pengguna, serta interaksi komponen antarmuka.
-- **Black-box Testing:** Functional Testing, Usability Testing, dan Security Testing untuk mengevaluasi perilaku aplikasi dari sisi pengguna pada Panel Admin maupun Portal Client.
-- **Performance Testing:** Load Testing dan Stress Testing untuk mengevaluasi perilaku sistem pada kondisi beban tertentu.
-- **User Acceptance Testing (UAT):** Pengujian untuk menilai kesesuaian aplikasi terhadap kebutuhan operasional layanan IT.
-
-Daftar tersebut merupakan rencana pengujian proyek. Pelaksanaan dan hasil masing-masing jenis pengujian akan dicatat pada dokumen terpisah.
-
----
-
-**Status Dokumen:** Draft – siap digunakan sebagai acuan penyusunan test scenario dan test case.
-
-**Catatan QA:** Alur proses pada dokumen ini merupakan ringkasan tingkat tinggi berdasarkan fungsionalitas utama aplikasi. Detail validasi formulir dan aturan bisnis pada masing-masing modul perlu diverifikasi secara bertahap seiring pelaksanaan skenario pengujian otomatis maupun manual.
+6. Alur Kerja Sistem
+Secara umum, proses layanan dimulai ketika Client mengajukan permohonan bantuan melalui fitur Membuat Ticket. Permohonan tersebut kemudian diproses oleh tim internal. Manager mengelola penugasan Staff dan menentukan SLA, sedangkan Staff menangani Ticket serta memperbarui status sesuai perkembangan pekerjaan. Client dan tim internal dapat memantau status Ticket melalui sistem. Setelah layanan diterima, Client dapat memberikan Rating dan Feedback.
+Alur rinci dan percabangan proses dapat dijelaskan lebih lanjut melalui diagram alur kerja atau flowchart sistem.
+Catatan Penyelarasan
+Dokumen ini disusun berdasarkan daftar fitur dan pembagian hak akses yang tercantum pada rangkuman matriks dalam pembahasan. Sebelum dijadikan dokumen final, nama fitur, deskripsi, dan tanda hak akses perlu dicocokkan kembali dengan file Matriks Role & Permission serta implementasi aplikasi. Khusus fitur Calendar, Setup Aplikasi, Article, Knowledge Base, Rating dan Feedback untuk Staff, serta Notifikasi, pastikan seluruhnya memang tersedia dan sesuai dengan hak akses aktual.
