@@ -49,7 +49,7 @@ Support Ticketing System menyediakan berbagai fitur untuk mendukung pengelolaan 
 
 Setiap role pengguna pada Support Ticketing System memiliki hak akses yang berbeda sesuai dengan tugas dan tanggung jawabnya. Pembagian hak akses tersebut mencakup akses terhadap fitur, fungsi, dan aktivitas yang tersedia di dalam sistem.
 
-Rincian pembagian hak akses untuk masing-masing role, yaitu Manager, Staff, dan Client, dapat dilihat pada dokumen Matriks Role & Permission.
+Rincian pembagian hak akses untuk masing-masing role, yaitu Manager, Staff, dan Client, dapat dilihat pada dokumen [Matriks Role & Permission](.
 
 # 6. Alur Kerja Sistem
 
