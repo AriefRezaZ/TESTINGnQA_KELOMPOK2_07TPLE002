@@ -18,14 +18,14 @@ Dokumen ini disusun dari perspektif Software Quality Assurance (QA) untuk member
 
 ## 3. Tujuan Aplikasi
 
-Berdasarkan fitur yang tersedia pada sistem, Support Ticketing System ditujukan untuk mendukung operasional layanan IT melalui sistem terpusat. Aktivitas yang didukung meliputi:
+Berdasarkan fitur yang tersedia pada sistem, Support Ticketing System ditujukan untuk mendukung pengelolaan layanan bantuan teknis (IT Support) secara terpusat. Aktivitas yang didukung meliputi:
 
-- Pengajuan, pelacakan, dan penyelesaian tiket dukungan teknis antara klien dan tim teknisi.
-- Pengelolaan proyek implementasi sistem dan jadwal kerja melalui tampilan tabel, papan Kanban, maupun kalender.
-- Pencatatan dan pemantauan inventaris aset IT perusahaan (termasuk data perangkat laptop dan aset IT lainnya).
-- Pengelolaan master data pendukung layanan (klien, departemen, kategori, prioritas, status, dan penomoran tiket).
-- Penyediaan basis pengetahuan (Knowledge Base / Artikel / FAQ) serta sistem penilaian (rating) layanan oleh klien.
-- Penyajian analitik performa teknisi dan statistik tiket melalui dashboard interaktif.
+* Pengajuan permohonan bantuan teknis (Ticket) oleh Client.
+* Pemantauan status dan perkembangan Ticket oleh Client dan tim internal.
+* Pengelolaan Ticket oleh Staff, termasuk penerimaan permohonan dan pembaruan status Ticket.
+* Pengelolaan penugasan Staff dan penentuan SLA oleh Manager.
+* Penyajian Dashboard dan statistik Ticket untuk membantu Manager memantau aktivitas layanan.
+* Pemberian Rating dan Feedback oleh Client terhadap layanan yang diterima.
 
 ## 4. Gambaran Umum Fitur
 
