@@ -58,7 +58,7 @@ Proyek ini disusun oleh Kelompok 2 sebagai bagian dari kegiatan Software Testing
 
 ## Kontribusi dan Dokumentasi
 
-Seluruh dokumentasi termasuk test scenario, test case, test execution, test result, serta test report dikelola dalam repository ini dan dijelaskan pada [System Overview] (https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/System%20Overview%20%E2%80%93%20Support%20Ticketing%20System.md) agar proses pengujian dapat dilakukan secara terstruktur, terdokumentasi, dan dapat ditelusuri.
+Seluruh dokumentasi termasuk test scenario, test case, test execution, test result, serta test report dikelola dalam repository ini dan dijelaskan pada [System Overview](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/System%20Overview%20%E2%80%93%20Support%20Ticketing%20System.md) agar proses pengujian dapat dilakukan secara terstruktur, terdokumentasi, dan dapat ditelusuri.
 
 ---
 
