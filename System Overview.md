@@ -1,8 +1,8 @@
-**SYSTEM OVERVIEW**
+# **SYSTEM OVERVIEW**
 
-**SUPPORT TICKETING SYSTEM**
+## **SUPPORT TICKETING SYSTEM**
 
-# 1. Deskripsi Sistem
+### 1. Deskripsi Sistem
 
 Support Ticketing System merupakan aplikasi berbasis web yang digunakan untuk mendukung pengelolaan layanan bantuan teknis (IT Support), mulai dari pencatatan permohonan bantuan, pengelolaan Ticket, penugasan Staff, hingga pemantauan status penyelesaian Ticket. Aplikasi ini menyediakan dua antarmuka utama yang disesuaikan dengan peran pengguna, yaitu Panel Admin untuk tim internal yang terdiri dari Manager dan Staff, serta Portal Client untuk pelanggan atau klien dalam mengajukan permohonan bantuan dan memantau status Ticket.
 
@@ -17,15 +17,10 @@ Berdasarkan fitur yang tersedia pada sistem, Support Ticketing System ditujukan 
 - Penyajian Dashboard dan statistik Ticket untuk membantu Manager memantau aktivitas layanan.
 - Pemberian Rating dan Feedback oleh Client terhadap layanan yang diterima.
 
-# 3. Role Pengguna
+# 3. Role dan Hak Akses Pengguna
 
-Support Ticketing System memiliki tiga role pengguna dengan hak akses yang berbeda, yaitu:
-
-| No. | Role    | Deskripsi                                                                                                                                                     |
-| --- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | Manager | Pengguna dari tim internal yang memiliki kewenangan untuk mengelola konfigurasi aplikasi, akun User, penugasan Ticket, SLA, serta memantau aktivitas layanan. |
-| 2   | Staff   | Pengguna dari tim internal yang bertugas menangani Ticket, menerima permohonan bantuan, memperbarui status Ticket, serta mengelola Article.                   |
-| 3   | Client  | Pengguna dari pihak pelanggan atau klien yang dapat mengajukan Ticket, memantau status penyelesaian, serta memberikan Rating dan Feedback.                    |
+Setiap role dan hak akses pengguna pada Support Ticketing System berbeda - beda sesuai dengan tugas dan tanggung jawabnya. 
+Rincian pembagian hak akses untuk masing-masing role, yaitu Manager, Staff, dan Client, dapat dilihat pada dokumen [Matriks Role & Permission](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Matriks%20dan%20Use%20Case/Matriks%20dan%20Use%20Case.md).                 |
 
 # 4. Fitur Sistem
 
@@ -45,14 +40,12 @@ Support Ticketing System menyediakan berbagai fitur untuk mendukung pengelolaan 
 - Rating dan Feedback – Memberikan serta melihat penilaian dan masukan terhadap layanan.
 - Notifikasi – Menyampaikan pemberitahuan terkait aktivitas dalam sistem.
 
-# 5. Hak Akses
-
-Setiap role pengguna pada Support Ticketing System memiliki hak akses yang berbeda sesuai dengan tugas dan tanggung jawabnya. Pembagian hak akses tersebut mencakup akses terhadap fitur, fungsi, dan aktivitas yang tersedia di dalam sistem.
-
-Rincian pembagian hak akses untuk masing-masing role, yaitu Manager, Staff, dan Client, dapat dilihat pada dokumen [Matriks Role & Permission](.
-
-# 6. Alur Kerja Sistem
+# 5. Alur Kerja Sistem
 
 Secara umum, proses layanan dimulai ketika Client mengajukan permohonan bantuan melalui fitur Membuat Ticket. Permohonan tersebut kemudian diproses oleh tim internal. Manager mengelola penugasan Staff dan menentukan SLA, sedangkan Staff menangani Ticket serta memperbarui status sesuai perkembangan pekerjaan. Client dan tim internal dapat memantau status Ticket melalui sistem. Setelah layanan diterima, Client dapat memberikan Rating dan Feedback.
 
-Alur rinci dan percabangan proses dapat dijelaskan lebih lanjut melalui diagram alur kerja atau flowchart sistem.
+Alur rinci dan percabangan proses dapat dijelaskan lebih lanjut melalui diagram alur kerja atau flowchart sistem sbb:
+
+- [Flowchart Client]
+- [Flowchart Staff]
+- [Flowchart Manager]
