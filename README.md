@@ -2,7 +2,7 @@
 
 ## Tentang Proyek
 
-Repository ini berisi dokumentasi, perencanaan, pelaksanaan, dan hasil pengujian perangkat lunak pada website Continuum (Support Ticketing System) sebagai bagian dari kegiatan Software Testing dan Quality Assurance.
+Repository ini berisi dokumentasi, perencanaan, pelaksanaan, dan hasil pengujian perangkat lunak pada website [Continuum (Support Ticketing System)](https://continuum.co.id/) sebagai bagian dari kegiatan Software Testing dan Quality Assurance.
 
 Proyek ini bertujuan untuk mengevaluasi kualitas website melalui beberapa jenis pengujian guna memastikan setiap fitur berjalan sesuai kebutuhan, alur sistem berfungsi dengan baik, serta kinerja aplikasi dapat memenuhi kebutuhan pengguna.
 
