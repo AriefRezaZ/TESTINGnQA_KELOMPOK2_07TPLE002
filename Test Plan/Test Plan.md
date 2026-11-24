@@ -81,8 +81,18 @@ Pengujian dilakukan dengan memberikan beban berupa sejumlah pengguna virtual yan
 
 Lingkungan pengujian meliputi:
 
-| **Komponen** · **Keterangan**<br>Operating System · Windows<br>Application · Support Ticketing System<br>Framework · Laravel<br>Programming Language · PHP<br>Database · MySQL<br>Web Server · Apache<br>Browser · Google Chrome<br>Version 157.0.8103.80 (Official Build) (64-bit)<br>Testing Framework · PHPUnit<br>Performance Testing Environment · Application Server : local dengan XAMPP<br>Database : MySQL<br>Testing Tool : Apache Jmeter<br>Load Configuration : Apache Jmeter |     |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| **Komponen** | **Keterangan** |
+|---|---|
+| Operating System | Windows |
+| Application | Support Ticketing System |
+| Framework | Laravel |
+| Programming Language | PHP |
+| Database | MySQL |
+| Web Server | Apache |
+| Browser | Google Chrome |
+| Version | 157.0.8103.80 (Official Build) (64-bit) |
+| Testing Framework | PHPUnit, Selenium |
+| Performance Testing Environment | Application Server: Local dengan XAMPP<br>Database: MySQL<br>Testing Tool: Apache JMeter<br>Load Configuration: Apache JMeter |
 
 ### 6. Test Tools
 
@@ -162,16 +172,15 @@ Pengujian dinyatakan selesai apabila:
 Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 
 1. Test Plan
-2. Test Scenario
-3. Test Documentation (test case, test execution, test result dan test evidence) yang terdiri dari:
+2. Test Documentation (test scenario, testcase, test execution, test result dan test evidence) yang terdiri dari:
 
    - [Dokumentasi White-Box Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20Automation%20Testing%20(whitebox).md)
    - [Dokumentasi Black-Box Testing]
    - [Dokumentasi Performa & Load Testing]
    - [Dokumentasi UAT](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20UAT.md)
    
-4. Automation Test Script
-5. Regression Testing Record
-6. Test Report
+3. Automation Test Script
+4. Regression Testing Record
+5. Test Report
 
 Seluruh dokumen dan hasil pengujian disimpan dalam repository GitHub sebagai dokumentasi pelaksanaan Software Testing pada Support Ticketing System.
