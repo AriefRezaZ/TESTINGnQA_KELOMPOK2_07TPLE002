@@ -168,7 +168,7 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
    - [Dokumentasi White-Box Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20Automation%20Testing%20(whitebox).md)
    - [Dokumentasi Black-Box Testing]
    - [Dokumentasi Performa & Load Testing]
-   - [Dokumentasi UAT]
+   - [Dokumentasi UAT](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20UAT.md)
    
 4. Automation Test Script
 5. Regression Testing Record
