@@ -10,7 +10,7 @@
 
 ## Test Case
 
-| No | Test Scenario ID | Category | Test Skenario | Role | Test Case ID | Jenis Pengujian | Teknik | Tools | Given | When | Then | Actual Result | Status |
+| No | Test Scenario ID | Category | Test Skenario | Role | Test Case ID | Jenis Pengujian | Teknik | Tools | Given | When | Then | Test Result | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | PTS-001 | Baseline | Mengukur waktu akses halaman entry point Continuum dan navigasi menuju portal. | Guest | TC-PTS-001 | Baseline Testing | Response Time Measurement | Apache JMeter | Aplikasi Continuum berjalan pada server lokal XAMPP dan halaman entry point dapat diakses. | JMeter mengirimkan request HTTP ke halaman entry point Continuum dan dilanjutkan dengan request menuju portal. | Sistem memberikan respons terhadap setiap request dan waktu respons masing-masing request dapat diukur serta dicatat sebagai baseline. |  | Not Run |
 | 2 | PTS-002 | Baseline | Mengukur waktu pemuatan halaman login Admin dan Client. | Guest | TC-PTS-002 | Baseline Testing | Response Time Measurement | Apache JMeter | Aplikasi Continuum berjalan pada server lokal XAMPP, database lokal tersedia, dan halaman login Admin serta Client dapat diakses. | JMeter mengirimkan HTTP GET request ke halaman `/admin/login` dan `/portal/login` secara terpisah. Pengujian dilakukan menggunakan jumlah request dan iterasi yang telah ditentukan. | Sistem memberikan respons terhadap kedua halaman login. Response Time, Throughput, dan Error Rate masing-masing request dapat diukur dan dicatat sebagai baseline. |  | Not Run |
