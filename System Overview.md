@@ -52,11 +52,5 @@ Alur rinci dan percabangan proses dapat dijelaskan lebih lanjut melalui diagram 
 
 ### 6. Dokumen Pengujian
 
-Perencanaan pengujian perangkat lunak pada Support Ticketing System didokumentasikan dalam **Test Plan** yang mencakup tujuan, ruang lingkup, strategi, lingkungan, tools, serta jadwal dan kriteria pengujian.
-
-Dokumen Test Plan dapat dilihat melalui tautan berikut:
-
-- [Test Plan – Support Ticketing System](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Plan/Test%20Plan.md)
-
-Dokumen tersebut menjadi acuan dalam pelaksanaan pengujian, mulai dari penyusunan Test Scenario dan Test Case hingga pelaksanaan serta pelaporan hasil pengujian.
+Perencanaan pengujian perangkat lunak pada Support Ticketing System didokumentasikan dalam [**Test Plan**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Plan/Test%20Plan.md) yang menjadi acuan dalam pelaksanaan pengujian, mulai dari penyusunan Test Scenario dan Test Case hingga pelaksanaan serta pelaporan hasil pengujian.
 
