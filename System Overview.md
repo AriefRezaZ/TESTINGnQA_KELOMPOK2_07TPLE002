@@ -49,3 +49,14 @@ Alur rinci dan percabangan proses dapat dijelaskan lebih lanjut melalui diagram 
 - [Flowchart Client](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/System%20Flowchart/new-client-process-flow.md)
 - [Flowchart Staff](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/System%20Flowchart/new-staff-process-flow.md)
 - [Flowchart Manager](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/System%20Flowchart/new-manager-process-flow.md)
+
+### 6. Dokumen Pengujian
+
+Perencanaan pengujian perangkat lunak pada Support Ticketing System didokumentasikan dalam **Test Plan** yang mencakup tujuan, ruang lingkup, strategi, lingkungan, tools, serta jadwal dan kriteria pengujian.
+
+Dokumen Test Plan dapat dilihat melalui tautan berikut:
+
+- [Test Plan – Support Ticketing System](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Plan/Test%20Plan.md)
+
+Dokumen tersebut menjadi acuan dalam pelaksanaan pengujian, mulai dari penyusunan Test Scenario dan Test Case hingga pelaksanaan serta pelaporan hasil pengujian.
+
