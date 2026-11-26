@@ -112,14 +112,15 @@ Lingkungan pengujian meliputi:
 
 Tools yang digunakan dalam pelaksanaan pengujian:
 
-| **Tools**       | **Kegunaan**                                           |
-| --------------- | ------------------------------------------------------ |
-| Browser         | Menjalankan Manual Testing                             |
-| PHPUnit         | Menjalankan Automation Testing                         |
-| Laravel         | Framework aplikasi dan lingkungan pengujian            |
-| Apache JMeter   | Menjalankan Performance Testing dan Load Testing       |
-| GitHub          | Menyimpan source code dan dokumentasi pengujian        |
-| Microsoft Excel | Menyusun Test Scenario, Test Case, dan hasil pengujian |
+| **Tools**       | **Kegunaan**                                                       |
+| --------------- | -------------------------------------------------------------------|
+| Browser         | Menjalankan Manual Testing                                         |
+| Laravel         | Framework aplikasi dan lingkungan pengujian                        |
+| PHPUnit         | Menjalankan Automation Testing                                     |
+| Selenium        | Menjalankan Automation Testing (Black Box Testing) melalui browser |
+| Apache JMeter   | Menjalankan Performance Testing dan Load Testing                   |
+| GitHub          | Menyimpan source code dan dokumentasi pengujian                    |
+| Microsoft Excel | Menyusun Test Scenario, Test Case, dan hasil pengujian             |
 
 ### 7. Test Roles and Responsibilities
 
