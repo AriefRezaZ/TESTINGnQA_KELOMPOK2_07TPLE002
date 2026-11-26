@@ -34,20 +34,27 @@ Pengujian dilakukan terhadap fitur-fitur berikut:
 
 Selain pengujian terhadap fitur berdasarkan Role, ruang lingkup pengujian juga mencakup:
 
+Selain pengujian terhadap fitur berdasarkan Role, ruang lingkup pengujian juga mencakup beberapa jenis pengujian berikut:
+
 **A. Functional Testing**
 
-- Manual Testing untuk memeriksa fungsi aplikasi berdasarkan Test Case.
-- Automation Testing menggunakan teknik White Box Testing untuk memeriksa logika internal program.
+- **Automation Testing (White Box Testing):** Pengujian dilakukan menggunakan test script secara otomatis untuk memeriksa logika internal program, alur eksekusi, kondisi, dan percabangan pada source code.
+- **Automation Testing (Black Box Testing):** Pengujian dilakukan secara otomatis melalui antarmuka aplikasi untuk memastikan fungsi dan respons sistem sesuai dengan kebutuhan berdasarkan Test Case.
 
-**B. Performance Testing**
+**B. Non-Functional Testing**
 
-- Mengukur waktu respons aplikasi dalam menjalankan proses atau fitur.
-- Mengevaluasi kinerja aplikasi berdasarkan beban akses yang diberikan.
+- **Performance Testing:** Mengukur waktu respons aplikasi dalam menjalankan proses atau fitur untuk mengevaluasi kinerja sistem.
+- **Load Testing:** Menguji kemampuan sistem dalam menangani sejumlah pengguna yang mengakses aplikasi secara bersamaan serta mengamati waktu respons dan stabilitas sistem selama pengujian berlangsung.
 
-**C. Load Testing**
+**C. User Acceptance Testing (UAT)**
 
-- Menguji kemampuan sistem dalam menangani sejumlah pengguna yang mengakses aplikasi secara bersamaan.
-- Mengamati waktu respons dan stabilitas sistem selama pengujian beban berlangsung.
+- Menguji penerimaan aplikasi berdasarkan kebutuhan dan ekspektasi pengguna.
+- Memastikan fitur dan alur kerja sistem dapat digunakan sesuai dengan kebutuhan masing-masing Role.
+
+**D. Regression Testing**
+
+- Memastikan fitur yang sebelumnya telah berjalan dengan baik tetap berfungsi setelah adanya perubahan atau perbaikan pada sistem.
+- Memeriksa kemungkinan munculnya dampak atau kesalahan baru pada fitur lain akibat perubahan tersebut.
 
 #### 3.2 Out of Scope
 
@@ -60,22 +67,29 @@ Pengujian tidak mencakup:
 
 ### 4. Test Strategy
 
-Strategi pengujian menggunakan pendekatan berikut:
+Strategi pengujian menggunakan beberapa pendekatan untuk mengevaluasi fungsionalitas, kinerja, serta kesesuaian sistem terhadap kebutuhan pengguna.
 
 **4.1 Functional Testing**
 
-Pengujian dilakukan untuk memastikan fungsi aplikasi berjalan sesuai dengan kebutuhan.
+Pengujian dilakukan untuk memastikan fungsi aplikasi berjalan sesuai dengan kebutuhan dan hasil yang diharapkan.
 
-- **Manual Testing:** Pengujian dilakukan secara langsung melalui aplikasi berdasarkan Test Scenario dan Test Case.
-- **Automation Testing:** Pengujian dilakukan menggunakan test script secara otomatis dengan teknik White Box Testing untuk memeriksa alur logika, kondisi, dan percabangan pada source code.
+- **Automation Testing (White Box Testing):** Pengujian dilakukan menggunakan test script secara otomatis untuk memeriksa logika internal program, alur eksekusi, kondisi, dan percabangan pada source code.
+- **Automation Testing (Black Box Testing):** Pengujian dilakukan menggunakan test script secara otomatis melalui antarmuka aplikasi berdasarkan Test Scenario dan Test Case untuk memastikan fungsi sistem berjalan sesuai dengan hasil yang diharapkan.
 
-**4.2 Performance Testing**
+**4.2 Non-Functional Testing**
 
-Pengujian dilakukan untuk mengevaluasi kinerja aplikasi berdasarkan waktu respons dan penggunaan sumber daya sistem ketika menjalankan proses tertentu.
+Pengujian dilakukan untuk mengevaluasi kinerja aplikasi dalam menangani permintaan pengguna.
 
-**4.3 Load Testing**
+- **Performance Testing:** Mengukur waktu respons aplikasi dalam menjalankan proses atau fitur tertentu.
+- **Load Testing:** Menguji kemampuan sistem dalam menangani sejumlah pengguna virtual yang mengakses sistem secara bersamaan serta mengamati waktu respons dan stabilitas sistem.
 
-Pengujian dilakukan dengan memberikan beban berupa sejumlah pengguna virtual yang mengakses sistem secara bersamaan untuk mengetahui kemampuan sistem dalam menangani permintaan pengguna.
+**4.3 User Acceptance Testing (UAT)**
+
+Pengujian dilakukan untuk memastikan fitur dan alur kerja aplikasi telah sesuai dengan kebutuhan serta ekspektasi pengguna berdasarkan masing-masing Role.
+
+**4.4 Regression Testing**
+
+Pengujian dilakukan untuk memastikan fungsi yang sebelumnya telah berjalan dengan baik tetap berfungsi setelah adanya perubahan atau perbaikan pada sistem, serta mengidentifikasi kemungkinan munculnya kesalahan pada fitur lain.
 
 ### 5. Test Environment
 
