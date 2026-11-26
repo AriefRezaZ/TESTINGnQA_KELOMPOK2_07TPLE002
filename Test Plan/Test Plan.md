@@ -175,7 +175,9 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 
    **Flowchart pengujian**
    
-<img width="580" height="542" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/23a1aaaa-3666-44c6-b389-6fd4d64e4f24" />
+               <img width="580" height="542" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/23a1aaaa-3666-44c6-b389-6fd4d64e4f24" />
+
+
 
 
 Seluruh dokumen dan hasil pengujian disimpan dalam repository GitHub sebagai dokumentasi pelaksanaan Software Testing pada Support Ticketing System.
