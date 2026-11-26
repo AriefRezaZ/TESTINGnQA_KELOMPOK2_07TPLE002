@@ -34,7 +34,6 @@
 | 30 | TS-MG-08 | Memilih Staff | Manager | UAT-MG-08 | List staff tampil dalam sistem dan dapat dipilih | [UAT 30](https://github.com) | Pass | |
 | 31 | TS-MG-09 | Menentukan SLA | Manager | UAT-MG-09 | SLA dapat ditentukan dengan mengisi tanggal perkiraan awal dan akhir pengerjaan | [UAT 31](https://github.com) | Pass | Ok |
 | 32 | TS-MG-10 | Penugasan Ticket | Manager | UAT-MG-10 | Penugasan dan SLA dapat disimpan oleh sistem | [UAT 32a](https://github.com), [UAT 32b](https://github.com) | Pass | Ok |
-
 | 33 | TS-MG-11 | Penugasan Ticket | Manager | UAT-MG-11 | Sistem menampilkan informasi kegagalan penyimpanan "Please enter a valid value. The field is incomplete or has an invalid date". Namun begitu, saat pengisian mandays dibuat minus tetap dapat tersimpan | [UAT 33a](https://github.com), [UAT 33b](https://github.com), [UAT 33c](https://github.com) | Fail | Mandays seharusnya terisi otomatis ketika tanggal awal dan akhir ditentukan |
 | 34 | TS-MG-12 | Melihat Status Ticket | Manager | UAT-MG-12 | Sistem menampilkan status terbaru | [UAT 34](https://github.com) | Pass | Ok |
 | 35 | TS-MG-13 | Logout | Manager | UAT-MG-13 | Sistem menampilkan tombol Sign out untuk keluar dan berhasil berpindah ke halaman utama login | [UAT 35](https://github.com) | Pass | Ok |
