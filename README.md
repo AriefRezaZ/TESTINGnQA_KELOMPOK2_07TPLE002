@@ -43,7 +43,7 @@ Proyek ini mengacu pada beberapa standar internasional terkait pengujian dan kua
 - [ISO/IEC 25002 : 2024](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/25002_2024.pdf) : Systems and software - engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model overview and usage
 - [IEEE Std 730™-2026](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/730-2026.pdf) : IEEE Standard for Software, Quality Assurance Processes
 - [IEEE Std 1012™-2024](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/1012-2024.pdf) : IEEE Standard for System, Software, and Hardware Verification and Validation
-- [IEEE Std 3407™-2025]([https://standards.ieee.org/ieee/3407/11396/](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/3407-2025.pdf)) : IEEE Standard for End-to-End, Software Testing Automation Tools
+- [IEEE Std 3407™-2025]([https://standards.ieee.org/ieee/3407/11396/](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/3407-2025.pdf) : IEEE Standard for End-to-End, Software Testing Automation Tools
 
 Standar tersebut digunakan sebagai referensi dalam penyusunan proses pengujian, dokumentasi, serta evaluasi kualitas perangkat lunak. Proyek ini bukan merupakan proses sertifikasi ISO.
 
