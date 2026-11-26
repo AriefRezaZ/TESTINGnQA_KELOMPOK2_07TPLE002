@@ -174,8 +174,8 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 5. Test Report
 
    **Flowchart pengujian**
-   
-               <img width="580" height="542" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/23a1aaaa-3666-44c6-b389-6fd4d64e4f24" />
+
+   <img width="580" height="542" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/23a1aaaa-3666-44c6-b389-6fd4d64e4f24" />
 
 
 
