@@ -198,4 +198,6 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 4. Regression Testing Record
 5. Test Report
 
+   <img width="870" height="812" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/874cf2d5-f90d-4f28-8349-995cae7d0483" />
+
 Seluruh dokumen dan hasil pengujian disimpan dalam repository GitHub sebagai dokumentasi pelaksanaan Software Testing pada Support Ticketing System.
