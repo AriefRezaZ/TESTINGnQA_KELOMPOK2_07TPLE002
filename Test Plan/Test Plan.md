@@ -186,18 +186,17 @@ Pengujian dinyatakan selesai apabila:
 
 Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 
-1. Test Plan
-2. Test Documentation (test scenario, testcase, test execution, test result dan test evidence) yang terdiri dari:
-
-   - [Dokumentasi White-Box Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20Automation%20Testing%20(whitebox).md)
-   - [Dokumentasi Black-Box Testing]
-   - [Dokumentasi Performa & Load Testing]
-   - [Dokumentasi UAT](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20UAT.md)
-   
-3. Automation Test Script
-4. Regression Testing Record
+1. [Test Plan](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Plan/Test%20Plan.md)
+2. Test Documentation (test scenario, test case, test execution, test result) yang terdiri dari:
+   - Dokumentasi White-Box Testing
+   - Dokumentasi Black-Box Testing
+   - Dokumentasi Performa & Load Testing
+   - Dokumentasi UAT
+3. Test Evidence
+4. Regression Testing
 5. Test Report
 
-   <img width="870" height="812" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/874cf2d5-f90d-4f28-8349-995cae7d0483" />
+<img width="435" height="406" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/23a1aaaa-3666-44c6-b389-6fd4d64e4f24" />
+
 
 Seluruh dokumen dan hasil pengujian disimpan dalam repository GitHub sebagai dokumentasi pelaksanaan Software Testing pada Support Ticketing System.
