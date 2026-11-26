@@ -32,38 +32,15 @@ Pengujian dilakukan terhadap fitur-fitur berikut:
 | **2**  | **Staff**   | Login , Melihat Ticket Board , Menerima Permohonan Ticket , Mengupdate Status Ticket , Melihat Status Ticket                                                  |
 | **3**  | **Manager** | Login , Melihat Dashboard & Statistik , Melihat Ticket Board , Menerima Permohonan Ticket , Mengubah SLA (mengelola penugasan Staff ) , Melihat Status Ticket |
 
-Selain pengujian terhadap fitur berdasarkan Role, ruang lingkup pengujian juga mencakup:
-
-Selain pengujian terhadap fitur berdasarkan Role, ruang lingkup pengujian juga mencakup beberapa jenis pengujian berikut:
-
-**A. Functional Testing**
-
-- **Automation Testing (White Box Testing):** Pengujian dilakukan menggunakan test script secara otomatis untuk memeriksa logika internal program, alur eksekusi, kondisi, dan percabangan pada source code.
-- **Automation Testing (Black Box Testing):** Pengujian dilakukan secara otomatis melalui antarmuka aplikasi untuk memastikan fungsi dan respons sistem sesuai dengan kebutuhan berdasarkan Test Case.
-
-**B. Non-Functional Testing**
-
-- **Performance Testing:** Mengukur waktu respons aplikasi dalam menjalankan proses atau fitur untuk mengevaluasi kinerja sistem.
-- **Load Testing:** Menguji kemampuan sistem dalam menangani sejumlah pengguna yang mengakses aplikasi secara bersamaan serta mengamati waktu respons dan stabilitas sistem selama pengujian berlangsung.
-
-**C. User Acceptance Testing (UAT)**
-
-- Menguji penerimaan aplikasi berdasarkan kebutuhan dan ekspektasi pengguna.
-- Memastikan fitur dan alur kerja sistem dapat digunakan sesuai dengan kebutuhan masing-masing Role.
-
-**D. Regression Testing**
-
-- Memastikan fitur yang sebelumnya telah berjalan dengan baik tetap berfungsi setelah adanya perubahan atau perbaikan pada sistem.
-- Memeriksa kemungkinan munculnya dampak atau kesalahan baru pada fitur lain akibat perubahan tersebut.
 
 #### 3.2 Out of Scope
 
 Pengujian tidak mencakup:
 
-1. Pengujian keamanan secara menyeluruh, seperti Penetration Testing.
-2. Pengujian infrastruktur jaringan dan perangkat keras secara mendalam.
-3. Pengujian kompatibilitas pada seluruh jenis perangkat dan browser.
-4. Pengujian Disaster Recovery dan pemulihan sistem dari bencana.
+a. Pengujian keamanan secara menyeluruh, seperti Penetration Testing.
+b. Pengujian infrastruktur jaringan dan perangkat keras secara mendalam.
+c. Pengujian kompatibilitas pada seluruh jenis perangkat dan browser.
+d. Pengujian Disaster Recovery dan pemulihan sistem dari bencana.
 
 ### 4. Test Strategy
 
@@ -195,11 +172,10 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 3. [Test Evidence](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Evidence)
 4. Regression Testing
 5. Test Report
+
+   **Flowchart pengujian**
    
-**Flowchart pengujian**
 <img width="580" height="542" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/23a1aaaa-3666-44c6-b389-6fd4d64e4f24" />
-
-
 
 
 Seluruh dokumen dan hasil pengujian disimpan dalam repository GitHub sebagai dokumentasi pelaksanaan Software Testing pada Support Ticketing System.
