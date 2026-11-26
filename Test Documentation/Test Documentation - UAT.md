@@ -2,8 +2,8 @@
 
 | No | Test Scenario ID | Fitur | Role | UAT Test Case ID | Test Result | Test Evidence | Status | User Feedback |
 |---|---|---|---|---|---|---|---|---|
-| 1 | TS-CL-01 | Login | Client | UAT-CL-01 | Login berhasil dan Dashboard Client tampil setelah proses autentikasi. | UAT 1 | Pass | Ok |
-| 2 | TS-CL-02 | Login | Client | UAT-CL-02 | Login tidak berhasil, terdapat informasi "These credential do not match our records" | UAT 2a, UAT 2b | Pass | Ok |
+| 1 | TS-CL-01 | Login | Client | UAT-CL-01 | Login berhasil dan Dashboard Client tampil setelah proses autentikasi. | [UAT 1](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Evidence/UAT/UAT%201.png) | Pass | Ok |
+| 2 | TS-CL-02 | Login | Client | UAT-CL-02 | Login tidak berhasil, terdapat informasi "These credential do not match our records" | [UAT 2a](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Evidence/UAT/UAT%202a.png), [UAT 2b](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Evidence/UAT/UAT%202b.png) | Pass | Ok |
 | 3 | TS-CL-03 | Membuat Ticket | Client | UAT-CL-03 | Seluruh isian form dapat dipilih/diinput dan ditampilkan | UAT 3 | Pass | Ok |
 | 4 | TS-CL-04 | Submit Ticket | Client | UAT-CL-04 | Form dapat disimpan oleh sistem | UAT 4 | Pass | Ok |
 | 5 | TS-CL-05 | Submit Ticket | Client | UAT-CL-05 | Pada pengecekan input mandatory (*) meskipun description tidak diisi namun tetap bisa Create | UAT 5a, UAT 5b, UAT 5c, UAT 5d | Fail | Descrition harus di mandatory |
