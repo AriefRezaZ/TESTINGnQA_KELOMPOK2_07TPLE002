@@ -91,12 +91,12 @@ Tools yang digunakan dalam pelaksanaan pengujian:
 
 | **Tools**       | **Kegunaan**                                                       |
 | --------------- | -------------------------------------------------------------------|
-| Browser         | Menjalankan Manual Testing                                         |
+| Browser         | Menjalankan Manual Testing dan mengakses aplikasi selama pengujian                                         |
 | Laravel         | Framework aplikasi dan lingkungan pengujian                        |
-| PHPUnit         | Menjalankan Automation Testing                                     |
-| Selenium        | Menjalankan Automation Testing (Black Box Testing) melalui browser |
-| Apache JMeter   | Menjalankan Performance Testing dan Load Testing                   |
-| GitHub          | Menyimpan source code dan dokumentasi pengujian                    |
+| PHPUnit         | Menjalankan Automation Testing (Whitebox Testing), termasuk penyimpanan script pengujian dan hasil eksekusinya sebagai dokumentasi.                                  |
+| Selenium        | Menjalankan Automation Testing (Blackbox Testing) melalui browser, termasuk penyimpanan script pengujian dan hasil eksekusinya sebagai dokumentasi.|
+| Apache JMeter   | Menjalankan Performance Testing dan Load Testing serta menghasilkan laporan pengujian.                  |
+| GitHub          | Menyimpan perencanaan, script automation testing, dan dokumentasi pengujian.                    |
 | Microsoft Excel | Menyusun Test Scenario, Test Case, dan hasil pengujian             |
 
 ### 7. Test Roles and Responsibilities
