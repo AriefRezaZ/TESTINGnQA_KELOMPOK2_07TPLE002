@@ -39,11 +39,10 @@ Pengujian perangkat lunak dalam proyek ini mencakup beberapa jenis pengujian ber
 
 Proyek ini mengacu pada beberapa standar internasional terkait pengujian dan kualitas perangkat lunak:
 
-- [ISO/IEC/IEEE 29119-5 : 2024](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/29119-5-2024.pdf) : Software and systems engineering — Software testing — Keyword-driven testing
 - [ISO/IEC 25002 : 2024](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/25002_2024.pdf) : Systems and software - engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model overview and usage
-- [IEEE Std 730™-2026](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/730-2026.pdf) : IEEE Standard for Software, Quality Assurance Processes
 - [IEEE Std 1012™-2024](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/1012-2024.pdf) : IEEE Standard for System, Software, and Hardware Verification and Validation
 - [IEEE Std 3407™-2025](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/3407-2025.pdf) : IEEE Standard for End-to-End, Software Testing Automation Tools
+- [IEEE Std 730™-2026](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/730-2026.pdf) : IEEE Standard for Software, Quality Assurance Processes
 
 Standar tersebut digunakan sebagai referensi dalam penyusunan proses pengujian, dokumentasi, serta evaluasi kualitas perangkat lunak. Proyek ini bukan merupakan proses sertifikasi ISO.
 
