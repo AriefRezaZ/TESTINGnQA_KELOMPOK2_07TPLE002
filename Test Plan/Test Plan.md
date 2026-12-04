@@ -136,12 +136,12 @@ Jadwal pelaksanaan pengujian direncanakan dalam tahapan berikut:
 | 1 | Penyusunan Test Plan | Minggu 1 |
 | 2 | Penyusunan Test Scenario | Minggu 2 |
 | 3 | Penyusunan Test Case | Minggu 2 |
-| 4 | Pelaksanaan pengujian fungsional | Minggu 3 |
-| 5 | Pembuatan Automation Test Script | Minggu 3 |
-| 6 | Pelaksanaan Automation Testing | Minggu 3 |
-| 7 | Persiapan dan pelaksanaan Performance Testing | Minggu 3 |
-| 8 | Pelaksanaan Load Testing | Minggu 3 |
-| 9 | Pelaksanaan Regression Testing dan UAT | Minggu 3–4 |
+| 5 | Pembuatan Automation Test Script (Whitebox) | Minggu 3 |
+| 6 | Pelaksanaan Automation Testing (Whitebox) | Minggu 3-4 |
+| 5 | Pembuatan Automation Test Script (Blackbox) | Minggu 3 |
+| 6 | Pelaksanaan Automation Testing (Blackbox) | Minggu 3 |
+| 7 | Persiapan dan pelaksanaan Performance Testing | Minggu 4 |
+| 9 | Pelaksanaan  UAT | Minggu 4 |
 | 10 | Analisis hasil dan penyusunan Test Report | Minggu 4 |
 
 Jadwal dapat disesuaikan dengan ketersediaan aplikasi, data pengujian, dan pelaksana pengujian.
