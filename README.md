@@ -62,7 +62,7 @@ Dokumentasi pengujian dikelola dalam repository ini agar seluruh aktivitas pengu
 
 | Dokumen | Deskripsi |
 |---|---|
-| [System Overview]((https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/System%20Overview.md)) | Deskripsi aplikasi, fitur, role, hak akses, dan alur kerja sistem. |
+| [System Overview](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/System%20Overview.md) | Deskripsi aplikasi, fitur, role, hak akses, dan alur kerja sistem. |
 | [Test Plan](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Plan/Test%20Plan.md) | Perencanaan, ruang lingkup, strategi, dan lingkungan pengujian. |
 | [Test Documentation](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Documentation) | Test Scenario, Test Case, Test Execution, Test Result, dan bukti pengujian. |
 | [Test Script](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Script) | Script pengujian otomatis untuk White-Box dan Black-Box Testing. |
