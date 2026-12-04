@@ -1,63 +1,74 @@
 # Software Testing & Quality Assurance
 
-### Tentang Proyek
+Repository ini berisi dokumentasi kegiatan **Software Testing dan Quality Assurance** pada website **Continuum (Support Ticketing System)** sebagai bagian dari kegiatan akademik mata kuliah Software Testing & Quality Assurance.
 
-Repository ini berisi dokumentasi, perencanaan, pelaksanaan, dan hasil pengujian perangkat lunak pada website [Continuum (Support Ticketing System)](https://continuum.co.id/) sebagai bagian dari kegiatan Software Testing dan Quality Assurance.
+Proyek ini bertujuan untuk mengevaluasi kualitas perangkat lunak melalui serangkaian pengujian fungsional dan non-fungsional, mengidentifikasi defect, serta menilai kesesuaian fungsi dan kinerja aplikasi terhadap kebutuhan pengguna.
 
-Proyek ini bertujuan untuk mengevaluasi kualitas website melalui beberapa jenis pengujian guna memastikan setiap fitur berjalan sesuai kebutuhan, alur sistem berfungsi dengan baik, serta kinerja aplikasi dapat memenuhi kebutuhan pengguna.
-
-### Aplikasi yang Diuji
+## Tentang Aplikasi
 
 | Informasi | Keterangan |
 |---|---|
-| Nama Aplikasi | Support Ticketing System Continuum |
-| Website | [https://continuum.co.id/](https://continuum.co.id/) |
-| Jenis Aplikasi | Company Profile Website |
+| Nama Aplikasi | Continuum – Support Ticketing System |
+| Website | [Continuum](https://continuum.co.id/) |
+| Jenis Aplikasi | IT Support Management System |
 | Platform | Web Application |
 
-### Tujuan Proyek
+## Tujuan Proyek
 
-- Memahami dan mengevaluasi fungsionalitas serta alur penggunaan website.
-- Menyusun dokumentasi pengujian perangkat lunak secara terstruktur.
-- Mengidentifikasi kesalahan (defect) dan potensi masalah pada sistem.
-- Melakukan Functional Testing secara manual dan Automation Testing menggunakan pendekatan White-box Testing.
+- Mengevaluasi fungsionalitas dan alur kerja aplikasi berdasarkan fitur yang tersedia.
+- Menyusun dokumentasi pengujian perangkat lunak secara terstruktur dan sistematis.
+- Mengidentifikasi kesalahan (*defect*) serta potensi masalah pada aplikasi.
+- Melaksanakan Functional Testing menggunakan pendekatan Black-Box dan White-Box Testing.
 - Mengevaluasi kinerja aplikasi melalui Performance Testing dan Load Testing.
-- Melakukan User Acceptance Testing (UAT) untuk memastikan aplikasi sesuai dengan kebutuhan dan ekspektasi pengguna.
-- Mendokumentasikan hasil pengujian serta rekomendasi perbaikan.
+- Melaksanakan User Acceptance Testing (UAT) untuk menilai kesesuaian aplikasi dengan kebutuhan pengguna.
+- Mendokumentasikan hasil pengujian, analisis, dan rekomendasi perbaikan.
 
-### Ruang Lingkup Pengujian
+## Ruang Lingkup Pengujian
 
 Pengujian perangkat lunak dalam proyek ini mencakup beberapa jenis pengujian berikut:
 
-- **Manual Testing (black-box Testing)**: Pengujian dilakukan secara langsung melalui aplikasi berdasarkan Test Scenario dan Test Case.
-- **Automation Testing (White-box Testing)**: Pengujian dilakukan menggunakan test script secara otomatis dengan teknik White Box Testing untuk memeriksa alur logika, kondisi, dan percabangan pada source code.
-- **Performance Testing**: Mengevaluasi kinerja aplikasi, khususnya waktu respons (response time).
-- **Load Testing**: Menguji kemampuan aplikasi dalam menangani sejumlah pengguna yang mengakses sistem secara bersamaan.
-- **User Acceptance Testing (UAT):** Menguji penerimaan aplikasi oleh pengguna untuk memastikan fitur dan alur sistem telah sesuai dengan kebutuhan pengguna.
+| Jenis Pengujian | Deskripsi |
+|---|---|
+| **Black-Box Testing** | Menguji fungsionalitas aplikasi berdasarkan Test Scenario dan Test Case tanpa memeriksa struktur internal source code. Pengujian dilakukan melalui antarmuka aplikasi. |
+| **White-Box Testing** | Menguji logika internal, percabangan, kondisi, dan alur eksekusi source code menggunakan test script otomatis dengan PHPUnit. |
+| **Performance Testing** | Mengevaluasi kinerja aplikasi berdasarkan waktu respons (*response time*) pada kondisi pengujian yang ditentukan serta mengevaluasi kemampuan aplikasi dalam menangani beban akses dari sejumlah pengguna secara bersamaan. |
+| **User Acceptance Testing (UAT)** | Mengevaluasi penerimaan aplikasi berdasarkan kebutuhan dan ekspektasi pengguna melalui skenario penggunaan. |
 
-### Standar dan Referensi
+## Standar dan Referensi
 
-Proyek ini mengacu pada beberapa standar internasional terkait pengujian dan kualitas perangkat lunak:
+Pelaksanaan pengujian dan dokumentasi proyek ini mengacu pada beberapa standar internasional yang relevan:
 
-- [ISO/IEC 25002 : 2024](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/25002_2024.pdf) : Systems and software - engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model overview and usage
-- [IEEE Std 1012™-2024](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/1012-2024.pdf) : IEEE Standard for System, Software, and Hardware Verification and Validation
-- [IEEE Std 3407™-2025](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/3407-2025.pdf) : IEEE Standard for End-to-End, Software Testing Automation Tools
-- [IEEE Std 730™-2026](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/730-2026.pdf) : IEEE Standard for Software, Quality Assurance Processes
+- [**ISO/IEC 25002:2024**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/25002_2024.pdf) – Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model overview and usage.
+- [**IEEE Std 1012-2024**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/1012-2024.pdf) – IEEE Standard for System, Software, and Hardware Verification and Validation.
+- [**IEEE Std 3407-2025**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/3407-2025.pdf)– IEEE Standard for End-to-End, Software Testing Automation Tools.
+- [**IEEE Std 730-2026**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Standards%20ISO%20QA%20%26%20Testing/730-2026.pdf) – IEEE Standard for Software Quality Assurance Processes.
 
-Standar tersebut digunakan sebagai referensi dalam penyusunan proses pengujian, dokumentasi, serta evaluasi kualitas perangkat lunak. Proyek ini bukan merupakan proses sertifikasi ISO.
+Standar tersebut digunakan sebagai referensi dalam penyusunan proses pengujian, dokumentasi, dan evaluasi kualitas perangkat lunak. Proyek ini bukan merupakan proses sertifikasi terhadap standar tersebut.
 
-### Tim Penguji
+## Tim Penguji
 
-Proyek ini disusun oleh **Kelompok 2** Kelas **07TPLE002** sebagai bagian dari kegiatan Software Testing dan Quality Assurance untuk mengevaluasi kualitas website, yang terdiri dari :
+Proyek ini disusun oleh **Kelompok 2**, kelas **07TPLE002**, sebagai bagian dari kegiatan akademik Software Testing & Quality Assurance.
+
+Anggota tim:
+
 1. Amri Hamzah - 231011400058
 2. Anggoro Riski - 231011400059
 3. Arief Reza Zakaria - 231011401693
 4. Asri Sukma Pratiwi - 231011400096
 
-### Kontribusi dan Dokumentasi
+## Dokumentasi Proyek
 
-Seluruh dokumentasi termasuk test scenario, test case, test execution, test result, serta test report dikelola dalam repository ini dan dijelaskan pada [System Overview](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/System%20Overview.md) agar proses pengujian dapat dilakukan secara terstruktur, terdokumentasi, dan dapat ditelusuri.
+Dokumentasi pengujian dikelola dalam repository ini agar seluruh aktivitas pengujian dapat ditelusuri secara sistematis.
+
+| Dokumen | Deskripsi |
+|---|---|
+| [System Overview]((https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/System%20Overview.md)) | Deskripsi aplikasi, fitur, role, hak akses, dan alur kerja sistem. |
+| [Test Plan](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Plan/Test%20Plan.md) | Perencanaan, ruang lingkup, strategi, dan lingkungan pengujian. |
+| [Test Documentation](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Documentation) | Test Scenario, Test Case, Test Execution, Test Result, dan bukti pengujian. |
+| [Test Script](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Script) | Script pengujian otomatis untuk White-Box dan Black-Box Testing. |
+| [Test Evidence](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Evidence) | Bukti pelaksanaan pengujian. |
+| Test Report | Rekapitulasi hasil, analisis, defect, kesimpulan, dan rekomendasi pengujian. |
 
 ---
 
-*Repository ini digunakan sebagai pusat dokumentasi seluruh aktivitas pengujian dan penjaminan kualitas perangkat lunak pada website Continuum.*
+Repository ini menjadi pusat dokumentasi seluruh aktivitas Software Testing dan Quality Assurance pada **Continuum – Support Ticketing System**.
