@@ -1,5 +1,6 @@
 # UAT (USER ACCEPTANCE TESTING)
 ### Detail Test : [Test Documentation - UAT](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Excel/Test%20Documentation%20-%20UAT.xlsx)
+### Sign-Off : [Sign-Off Document - UAT](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Excel/UAT-Sign%20Off%20Document.pdf)
 
 | No | Test Scenario ID | Fitur | Role | UAT Test Case ID | Test Result | Test Evidence | Status | User Feedback |
 |---|---|---|---|---|---|---|---|---|
