@@ -2,7 +2,7 @@
 
 | No | Test Scenario ID | Fitur | Role | Test Case ID | Test Result | Test Evidence | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | TS-CL-01 | Login | Client | ATC-CL-LOGIN-01 | Sistem berhasil memverifikasi Password dan mengembalikan data Client |CL-LOGIN-01  |  Pass|
+| 1 | TS-CL-01 | Login | Client | ATC-CL-LOGIN-01 | Sistem berhasil memverifikasi Password dan mengembalikan data Client |[CL-LOGIN-01](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Evidence/AUTOMATION%20WHITE%20BOX%20TESTING/CL-LOGIN-01.png)  |  Pass|
 | 2 | TS-CL-02 | Login | Client | ATC-CL-LOGIN-02 | Autentikasi gagal, sesi tetap guest (tidak terautentikasi), tidak ada akses ke panel Portal, dan pengguna tetap di halaman login dengan pesan kesalahan kredensial |CL-LOGIN-02 |Pass  |
 | 3 | TS-CL-02 | Login | Client | ATC-CL-LOGIN-03 | Autentikasi gagal, sesi tetap guest, tidak ada akses ke panel Portal, dan pengguna tetap di halaman login dengan pesan kesalahan kredensial |CL-LOGIN-03 |Pass  |
 | 4 | TS-CL-02 | Login | Client | ATC-CL-LOGIN-04 | Auth::logout() dan session()->invalidate() dijalankan sehingga pengguna menjadi guest, Notification "Access Denied" dengan pesan "Your account is inactive. Please contact the administrator." dikirim, dan request dialihkan kembali (redirect back) |CL-LOGIN-04  |Pass  |
