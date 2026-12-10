@@ -76,6 +76,9 @@ Non-Functional Testing dilakukan untuk mengevaluasi karakteristik kinerja aplika
 
 UAT dilakukan untuk mengevaluasi apakah fitur dan alur kerja aplikasi telah sesuai dengan kebutuhan serta ekspektasi pengguna berdasarkan masing-masing role. Pengujian menggunakan skenario penggunaan yang merepresentasikan aktivitas Client, Staff, dan Manager.
 
+### 4.4 API Testing
+API Testing dilakukan untuk menguji komunikasi dan pertukaran data melalui Application Programming Interface (API), termasuk validasi request, response, serta kesesuaian data yang dikirim dan diterima oleh sistem.
+
 ## 5. Test Environment
 
 Pengujian dilakukan menggunakan lingkungan aplikasi lokal. Rincian lingkungan pengujian adalah sebagai berikut:
@@ -95,6 +98,7 @@ Pengujian dilakukan menggunakan lingkungan aplikasi lokal. Rincian lingkungan pe
 | Automation Testing Framework | PHPUnit |
 | Browser Automation Tool | Selenium 4.54.0 |
 | Performance Testing Tool | Apache JMeter 5.6.3 |
+| API Testing Tool | Postman |
 
 **Lingkungan Performance dan Load Testing:**
 
@@ -115,6 +119,7 @@ Tools yang digunakan dalam pelaksanaan pengujian:
 | **Selenium** | Menjalankan Automation Testing (Black-Box Testing) melalui interaksi otomatis pada browser. |
 | **Python** | Bahasa pemrograman untuk menyusun dan menjalankan test script Selenium. |
 | **Apache JMeter** | Menjalankan Performance Testing dan Load Testing serta menghasilkan data dan laporan pengujian. |
+| **Postman** | Menguji API dengan mengirimkan request ke endpoint dan memeriksa response yang diberikan oleh server. |
 | **GitHub** | Menyimpan source code pengujian dan dokumentasi proyek. |
 | **Microsoft Excel** | Menyusun Test Scenario, Test Case, Test Execution, dan rekapitulasi hasil pengujian. |
 
@@ -122,10 +127,10 @@ Tools yang digunakan dalam pelaksanaan pengujian:
 
 | Pelaksana | Tanggung Jawab |
 |---|---|
-| **Asri Sukma Pratiwi** | Menyusun Use Case, Test Plan, Test Scenario, dan UAT Test Scenario; mengoordinasikan pelaksanaan UAT serta mendokumentasikan temuan selama proses pengujian. |
-| **Arief Reza Zakaria** | Menyusun Flowchart dan Performance Test Case, menjalankan Performance Testing dan Load Testing, serta menyiapkan Test Evidence untuk Automation Testing. |
-| **Anggoro Riski** | Menyusun Automation Test Case, menjalankan Automation Testing (White-Box Testing), serta menyiapkan Test Evidence untuk pengujian tersebut. |
-| **Amri Hamzah** | Menyusun Test Case, melaksanakan pengujian fungsional melalui antarmuka aplikasi, serta menyiapkan Test Evidence untuk pengujian tersebut. |
+| **Asri Sukma Pratiwi** | Menyusun Use Case, Test Plan, Test Scenario, dan UAT Test Scenario; mengoordinasikan pelaksanaan UAT, serta menyusun test report |
+| **Arief Reza Zakaria** | Menyusun Flowchart , Menyusun test case dan menjalankan  Performance Testing, mendokumentasikan hasil pengujian Performance Testing|
+| **Anggoro Riski** |Menyusun Test Case dan menjalankan Automation White-box Testing , serta mendokumentasikan hasil pengujian White-box Testing |
+| **Amri Hamzah** | Menyusun Test Case dan menjalankan Automation Black-box Testing dan API Testing, , mendokumentasikan hasil pengujian Black-box Testing dan API Testing |
 
 ## 8. Test Schedule
 
@@ -136,13 +141,14 @@ Jadwal pelaksanaan pengujian direncanakan dalam tahapan berikut:
 | 1 | Penyusunan Test Plan | Minggu 1 |
 | 2 | Penyusunan Test Scenario | Minggu 2 |
 | 3 | Penyusunan Test Case | Minggu 2 |
+| 4 | Persiapan dan pelaksanaan API Testing | Minggu 3 |
 | 5 | Pembuatan Automation Test Script (Whitebox) | Minggu 3 |
 | 6 | Pelaksanaan Automation Testing (Whitebox) | Minggu 3-4 |
-| 5 | Pembuatan Automation Test Script (Blackbox) | Minggu 3 |
-| 6 | Pelaksanaan Automation Testing (Blackbox) | Minggu 3 |
-| 7 | Persiapan dan pelaksanaan Performance Testing | Minggu 4 |
-| 9 | Pelaksanaan  UAT | Minggu 4 |
-| 10 | Analisis hasil dan penyusunan Test Report | Minggu 4 |
+| 7 | Pembuatan Automation Test Script (Blackbox) | Minggu 3 |
+| 8 | Pelaksanaan Automation Testing (Blackbox) | Minggu 3 |
+| 9 | Persiapan dan pelaksanaan Performance Testing | Minggu 4 |
+| 10 | Pelaksanaan  UAT | Minggu 4 |
+| 11 | Analisis hasil dan penyusunan Test Report | Minggu 4 |
 
 Jadwal dapat disesuaikan dengan ketersediaan aplikasi, data pengujian, dan pelaksana pengujian.
 
@@ -165,11 +171,10 @@ Pengujian dapat dimulai apabila:
 Pengujian dinyatakan selesai apabila:
 
 1. Seluruh Test Case yang direncanakan telah dieksekusi atau status pelaksanaannya telah didokumentasikan.
-2. Hasil pengujian, termasuk PASS, FAIL, atau status lain yang digunakan, telah dicatat.
-3. Defect dan temuan selama pengujian telah didokumentasikan.
-4. Hasil eksekusi Automation Testing telah disimpan.
-5. Hasil Performance Testing dan Load Testing telah dianalisis berdasarkan metrik yang ditentukan.
-6. Test Report telah disusun berdasarkan hasil pengujian yang benar-benar dilaksanakan.
+2. Script Pengujian Automation Testing telah disimpan.
+3. Hasil pengujian, termasuk PASS, FAIL, atau status lain yang digunakan, telah dicatat.
+4. Defect dan temuan selama pengujian telah didokumentasikan.
+5. Test Report telah disusun berdasarkan hasil pengujian yang benar-benar dilaksanakan.
 
 ## 10. Risks and Mitigation
 
@@ -196,12 +201,11 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
    - Test Result.
 3. [**Test Script**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Script/Black-Box%20Testing) – script otomatis untuk PHPUnit dan Selenium.
 4. [**Test Evidence**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Evidence) – bukti pelaksanaan dan hasil pengujian.
-5. **Test Report** – ringkasan hasil, analisis, defect, kesimpulan, dan rekomendasi pengujian.
+5. [**Test Report**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Report/Test%20Report.md) – ringkasan hasil, analisis, defect, kesimpulan, dan rekomendasi pengujian.
 
 ## 12. Flowchart Pengujian
 
    <img width="580" height="542" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/23a1aaaa-3666-44c6-b389-6fd4d64e4f24" />
-
 
 
 
