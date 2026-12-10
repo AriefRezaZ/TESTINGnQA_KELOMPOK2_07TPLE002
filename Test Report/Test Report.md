@@ -25,6 +25,7 @@ Laporan ini menyajikan hasil eksekusi pengujian, temuan atau defect, analisis ha
 | Black-Box Testing Tool | Selenium 4.54.0 |
 | Programming Language Selenium | Python 3.13.2 |
 | Performance Testing Tool | Apache JMeter |
+| API Testing Tool | Postman |
 
 ## 3. Ruang Lingkup Pengujian
 
@@ -41,6 +42,7 @@ Jenis pengujian yang dilaksanakan:
 1. **White-Box Testing:** menguji logika dan struktur internal program menggunakan PHPUnit.
 2. **Black-Box Testing:** menguji fungsi aplikasi melalui antarmuka browser menggunakan Selenium.
 3. **Performance Testing:** mengukur waktu respons aplikasi dan mengevaluasi kinerja aplikasi ketika menerima beban pengguna virtual secara bersamaan menggunakan Apache JMeter 
+4. **API Testing:**  menguji komunikasi dan pertukaran data melalui Application Programming Interface (API)
 5. **User Acceptance Testing (UAT):** mengevaluasi kesesuaian aplikasi dengan kebutuhan dan ekspektasi pengguna.
 
 ## 4. Lingkungan dan Tools Pengujian
@@ -112,7 +114,20 @@ Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujia
 | N/A | 0 |
 | **Total** | **9** |
 
-### 5.4 User Acceptance Testing (UAT)
+### 5.4 Performance Testing
+
+**API Testing dijalankan melalui postman, namun berdasarkan pemeriksaan struktur routing dan source code aplikasi Continuum, tidak ditemukan REST API internal yang menjadi objek pengujian. Oleh karena itu, API Testing tidak dilaksanakan **
+
+**Rekapitulasi hasil pengujian:**
+
+| Status | Jumlah |
+|---|---:|
+| PASS | 0 |
+| FAIL | 0 |
+| N/A | 10 |
+| **Total** | **10** |
+
+### 5.5 User Acceptance Testing (UAT)
 
 **UAT dilakukan untuk mengevaluasi kesesuaian fungsi dan alur penggunaan aplikasi berdasarkan kebutuhan serta ekspektasi pengguna.**
 
@@ -136,6 +151,7 @@ Pengujian melibatkan aktivitas Client, Staff, dan Manager.
 | White-Box Testing | PHPUnit | 100 | 0 | 0 |
 | Black-Box Testing | Selenium | 31 | 2 | 2 |
 | Performance Testing | Apache JMeter | 6 | 3 | 0 |
+| API Testing | Postman | 0 | 0 | 10 |
 | UAT | UAT Test Scenario | 31 | 2 | 2 |
 
 **Berdasarkan hasil pengujian, ditemukan beberapa bug atau defect sebagai berikut:**
@@ -182,7 +198,8 @@ Oleh karena itu, perbaikan sebaiknya difokuskan pada validasi input Ticket, vali
 1. **White-Box Testing:** Test Script dan screenshot hasil eksekusi PHPUnit.
 2. **Black-Box Testing:** Test Script dan screenshot hasil eksekusi Selenium.
 3. **Performance Testing Testing:** screenshot hasil pengujian Apache JMeter.
-4. **UAT:** screenshot hasil pengujian dan User Feedback.
+4. **API Testing:** screenshot hasil pencarian awal REST API.
+5. **UAT:** screenshot hasil pengujian dan User Feedback.
 
 Seluruh evidence dan dokumentasi pengujian disimpan dalam repository GitHub proyek.
 
