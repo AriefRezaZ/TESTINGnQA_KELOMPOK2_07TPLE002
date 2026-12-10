@@ -57,6 +57,7 @@ Jenis pengujian yang dilaksanakan:
 | White-Box Testing | PHPUnit |
 | Black-Box Testing | Selenium |
 | Performance Testing | Apache JMeter |
+| API Testing | Postman |
 
 ## 5. Hasil Pengujian
 
@@ -114,7 +115,7 @@ Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujia
 | N/A | 0 |
 | **Total** | **9** |
 
-### 5.4 Performance Testing
+### 5.4 API Testing
 
 **API Testing dijalankan melalui postman, namun berdasarkan pemeriksaan struktur routing dan source code aplikasi Continuum, tidak ditemukan REST API internal yang menjadi objek pengujian. Oleh karena itu, API Testing tidak dilaksanakan **
 
