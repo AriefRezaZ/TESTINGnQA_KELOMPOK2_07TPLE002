@@ -38,7 +38,7 @@ Pengujian dilakukan terhadap fitur utama aplikasi berdasarkan tiga role pengguna
 
 Jenis pengujian yang dilaksanakan:
 
-1. **White-Box Testing:** menguji logika internal program menggunakan PHPUnit.
+1. **White-Box Testing:** menguji logika dan struktur internal program menggunakan PHPUnit.
 2. **Black-Box Testing:** menguji fungsi aplikasi melalui antarmuka browser menggunakan Selenium.
 3. **Performance Testing:** mengukur waktu respons aplikasi dan mengevaluasi kinerja aplikasi ketika menerima beban pengguna virtual secara bersamaan menggunakan Apache JMeter 
 5. **User Acceptance Testing (UAT):** mengevaluasi kesesuaian aplikasi dengan kebutuhan dan ekspektasi pengguna.
@@ -58,38 +58,29 @@ Jenis pengujian yang dilaksanakan:
 
 ## 5. Hasil Pengujian
 
-### 5.1 White-Box Testing
+### 5.1 Automation White-Box Testing
 
 White-Box Testing dilakukan menggunakan PHPUnit untuk memeriksa logika internal program pada bagian source code yang menjadi objek pengujian.
 
 Pengujian mencakup model, autentikasi, middleware, hak akses, dan komponen antarmuka aplikasi.
 
-**Hasil eksekusi PHPUnit:**
+**Ringkasan Hasil Pengujian:**
 
 | File Pengujian | Jumlah Test | Hasil |
 |---|---:|---|
 | AccessAndUiWhiteboxTest.php | 22 | PASS |
 | TicketModelsWhiteboxTest.php | 27 | PASS |
-| ClientLoginTest.php | 4 | PASS |
-| ClientCreateTicketTest.php | 1 | PASS |
-| Unit ExampleTest.php | 1 | PASS |
-| Feature ExampleTest.php | 1 | PASS |
-| **Total** | **56** | **PASS** |
+| Basis Path Test Script.php | 51 | PASS |
+| **Total** | **100** | **PASS** |
 
-**Ringkasan hasil eksekusi:**
 
-| Metrik | Hasil |
+| Status | Jumlah |
 |---|---:|
-| Total Tests | 56 |
-| Passed | 56 |
-| Failed | 0 |
-| Assertions | 145 |
+| PASS | 100 |
+| FAIL | 0 |
+| N/A | 0 |
+| **Total baris pengujian** | **100** |
 
-Berdasarkan hasil eksekusi `php artisan test`, seluruh 56 test berhasil dijalankan tanpa kegagalan.
-
-Dari keseluruhan test tersebut, 49 test terdapat pada dua file pengujian White-Box utama, yaitu `AccessAndUiWhiteboxTest.php` dan `TicketModelsWhiteboxTest.php`.
-
-Hasil ini menunjukkan bahwa fungsi dan kondisi yang diperiksa melalui test script PHPUnit memberikan hasil sesuai dengan assertion yang telah ditentukan.
 
 ### 5.2 Automation Black-Box Testing
 
@@ -97,7 +88,7 @@ Automation Black-Box Testing dilakukan menggunakan Selenium untuk memverifikasi 
 
 Pengujian mencakup alur penggunaan aplikasi berdasarkan role Client, Staff, dan Manager.
 
-**Rekapitulasi hasil pengujian:**
+**Ringkasan Hasil Pengujian:**
 
 | Status | Jumlah |
 |---|---:|
@@ -107,32 +98,6 @@ Pengujian mencakup alur penggunaan aplikasi berdasarkan role Client, Staff, dan 
 | **Total baris pengujian** | **35** |
 
 Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujian dengan status FAIL. Dua baris berstatus N/A karena tidak dijalankan.
-**Temuan Automation Black-Box Testing:**
-
-| Test Case | Fitur | Hasil Aktual | Status |
-|---|---|---|---|
-| TC-CL-BB-05 | Submit Ticket | Ticket berhasil disimpan meskipun Description tidak diisi. | FAIL |
-| TC-MNG-BB-11, TC-MNG-BB-11B, TC-MNG-BB-11C | Penugasan Ticket | Sistem masih mengizinkan penyimpanan Ticket tanpa memilih Staff dan tanpa mengisi Target Closing Date serta Mandays sesuai skenario pengujian. | FAIL |
-
-**Analisis Temuan:**
-
-1. **Validasi Description pada pembuatan Ticket**
-
-   Pada TC-CL-BB-05, sistem masih mengizinkan Client menyimpan Ticket tanpa mengisi Description, meskipun field tersebut ditandai wajib diisi.
-
-   Kondisi ini menunjukkan bahwa validasi Description belum berjalan sesuai dengan hasil yang diharapkan.
-
-2. **Validasi penugasan Ticket oleh Manager**
-
-   Pada TC-MNG-BB-11 beserta variasi TC-MNG-BB-11B dan TC-MNG-BB-11C, ditemukan bahwa sistem masih mengizinkan penyimpanan Ticket ketika terdapat data penugasan atau SLA yang tidak diisi sesuai skenario pengujian.
-
-   Kondisi ini menunjukkan bahwa validasi pada pemilihan Staff, Target Closing Date, dan Mandays perlu diperiksa kembali.
-
-**Rekomendasi:**
-
-- Menambahkan atau memperbaiki validasi wajib pada field Description.
-- Memastikan pemilihan Staff dan pengisian data SLA divalidasi sesuai aturan bisnis yang ditetapkan.
-- Memastikan nilai Mandays tidak menerima nilai yang tidak valid.
 
 ### 5.3 Performance Testing
 
@@ -144,24 +109,12 @@ Pengujian terdiri dari Baseline Testing dan beberapa jenis pengujian performa, s
 
 | Status | Jumlah |
 |---|---:|
-| PASS | 5 |
+| PASS | 6 |
 | FAIL | 3 |
-| Not Run | 1 (belum dijalankan) |
+| N/A | 0 |
 | **Total** | **9** |
 
-**Analisis Performance Testing:**
-**Rekapitulasi hasil Performance Testing:**
-
-| Test Scenario ID | Test Case ID | Jenis Pengujian | Hasil Pengujian | Status |
-|---|---|---|---|---|
-| PTS-004 | TC-PTS-004 | Load Testing | Rata-rata response time proses portal login ke halaman admin sebesar 10.144 ms, error rate 0%, throughput tercatat 0,93. | FAIL |
-| PTS-006 | TC-PTS-006 | Spike Testing | Pada 50 pengguna serentak, error rate 0%. Pada 100 pengguna serentak, error rate meningkat menjadi 100%. | FAIL |
-| PTS-008 | TC-PTS-008 | Soak Testing | Average response time sebesar 16.359 ms. | FAIL |
-
-
-Hasil tersebut menunjukkan bahwa respons aplikasi berbeda pada setiap skenario dan konfigurasi beban. Peningkatan jumlah pengguna virtual pada pengujian tertentu juga menunjukkan adanya penurunan kinerja yang perlu dievaluasi. Hasil ini juga menunjukkan bahwa tidak adanya error belum tentu berarti kinerja aplikasi telah memenuhi kriteria penerimaan. Waktu respons tetap perlu dievaluasi berdasarkan target yang ditentukan dalam Acceptance Criteria.
-
-### 5.5 User Acceptance Testing (UAT)
+### 5.4 User Acceptance Testing (UAT)
 
 UAT dilakukan untuk mengevaluasi kesesuaian fungsi dan alur penggunaan aplikasi berdasarkan kebutuhan serta ekspektasi pengguna.
 
@@ -176,66 +129,55 @@ Pengujian melibatkan aktivitas Client, Staff, dan Manager.
 | N/A | 2 |
 | **Total baris pengujian** | **35** |
 
-**Temuan UAT:**
-
-| UAT Test Case ID | Role | Fitur | Hasil Aktual | User Feedback | Status |
-|---|---|---|---|---|---|
-| UAT-CL-05 | Client | Submit Ticket | Ticket tetap dapat dibuat meskipun Description tidak diisi. | Description harus mandatory. | FAIL |
-| UAT-MG-11 | Manager | Penugasan Ticket | Sistem menampilkan informasi kegagalan penyimpanan untuk input tanggal yang tidak valid. Namun, Mandays dengan nilai negatif masih dapat disimpan. | Mandays seharusnya terisi otomatis ketika tanggal awal dan akhir ditentukan. | FAIL |
-
-**Analisis UAT:**
-
-1. Sebagian besar skenario UAT memperoleh status PASS, yang menunjukkan bahwa alur penggunaan utama aplikasi dapat dijalankan sesuai dengan hasil yang diharapkan pengguna.
-2. Pada UAT-CL-05, pengguna menemukan bahwa Description masih dapat dikosongkan ketika membuat Ticket. Hal ini menunjukkan perlunya perbaikan validasi input.
-3. Pada UAT-MG-11, pengguna menemukan bahwa nilai Mandays negatif masih dapat disimpan. Selain itu, pengguna mengharapkan Mandays dapat terisi otomatis berdasarkan tanggal awal dan akhir pengerjaan.
-
-Temuan UAT menjadi masukan untuk perbaikan aplikasi agar fungsi yang tersedia lebih sesuai dengan kebutuhan pengguna.
-
-## 6. Defect dan Temuan Pengujian
-
-Berdasarkan hasil Automation Black-Box Testing dan UAT, ditemukan beberapa ketidaksesuaian pada aplikasi.
-
-| No. | Temuan | Sumber Pengujian | Dampak |
-|---|---|---|---|
-| 1 | Description pada pembuatan Ticket dapat dikosongkan dan Ticket tetap berhasil disimpan. | TC-CL-BB-05 dan UAT-CL-05 | Ticket dapat tersimpan tanpa deskripsi permasalahan dari Client. |
-| 2 | Sistem masih mengizinkan penyimpanan Ticket tanpa memilih Staff dan tanpa melengkapi data Target Closing Date serta Mandays sesuai skenario pengujian. | TC-MNG-BB-11, TC-MNG-BB-11B, TC-MNG-BB-11C | Data penugasan dan SLA dapat tersimpan dalam kondisi yang tidak sesuai dengan kebutuhan pengujian. |
-| 3 | Mandays dengan nilai negatif masih dapat disimpan. | UAT-MG-11 | Data estimasi waktu pengerjaan dapat menjadi tidak valid. |
-
-Temuan-temuan tersebut akan disampaikan kepada pihak pengembang untuk ditindaklanjuti.
-
-## 7. Kesimpulan
+## 6. Rekap dan Temuan Pengujian
 
 Rekapitulasi Keseluruhan Hasil Pengujian
 
 | Jenis Pengujian | Tools | PASS | FAIL | N/A / Not Run / Belum Dicantumkan |
 |---|---|---:|---:|---:|
-| White-Box Testing | PHPUnit | 56 | 0 | 0 |
+| White-Box Testing | PHPUnit | 100 | 0 | 0 |
 | Black-Box Testing | Selenium | 31 | 2 | 2 |
-| Performance Testing | Apache JMeter | 5 | 3 | 1 |
+| Performance Testing | Apache JMeter | 6 | 3 | 0 |
 | UAT | UAT Test Scenario | 31 | 2 | 2 |
 
-Berdasarkan hasil pengujian yang telah dilaksanakan, diperoleh kesimpulan sebagai berikut:
+Berdasarkan hasil pengujian, ditemukan beberapa bug atau defect sebagai berikut:
 
-1. **White-Box Testing:** seluruh 56 test berhasil dieksekusi menggunakan PHPUnit dengan status PASS dan tidak ditemukan kegagalan assertion. (**belum final**)
-2. **Black-Box Testing:** dari 35 baris pengujian, terdapat 31 PASS, 2 FAIL, 2 N/A. Temuan utama berkaitan dengan validasi Description pada pembuatan Ticket dan validasi data penugasan serta SLA oleh Manager.
-3. **Performance Testing:** dari 9 Test Case, terdapat 5 PASS, 3 FAIL, dan 1 Not Run. Hasil pengujian menunjukkan bahwa waktu respons dan stabilitas aplikasi berbeda pada setiap skenario beban.
-4. **Load Testing:** dua skenario yang tercatat sebagai Load Testing menunjukkan error rate 0%, tetapi response time meningkat dari 6.193 ms menjadi 10.144 ms.
-5. **UAT:** dari 35 baris pengujian, terdapat 31 PASS, 2 FAIL, dan 2 N/A. Pengguna memberikan masukan terkait validasi Description dan perhitungan Mandays.
+| No. | Sumber Pengujian | Temuan | Test Case ID | Dampak |
+|---|---|---|---|---|
+| 1 | BlackBox Testing | Ticket berhasil disimpan meskipun Description tidak diisi. | TC-CL-BB-05 | Ticket dapat tersimpan tanpa deskripsi permasalahan dari Client. |
+| 2 | BlackBox Testing | Sistem masih mengizinkan penyimpanan Ticket tanpa memilih Staff dan tanpa mengisi Target Closing Date serta Mandays sesuai skenario pengujian. | TC-MNG-BB-11 | Data penugasan dan SLA dapat tersimpan dalam kondisi yang tidak sesuai dengan kebutuhan pengujian. |
+| 3 | Performance Testing (Load testing) | Respon time rata2 halaman portal login ke login admin = 10144ms. Error Rate 0%, Throughput 0,93sec | TC-PTS-004 | Waktu respons yang mencapai 10.144 ms dapat membuat pengguna harus menunggu lebih lama saat mengakses halaman, sehingga menghambat kelancaran operasional. |  
+| 4 | Performance Testing (Spike testing) | Pada percobaan 50 user serentak error rate 0%. Pada percobaan 100 user serentak error rate 100% | TC-PTS-006  | Sistem tidak mampu menangani lonjakan hingga 100 pengguna secara bersamaan, sehingga berisiko menyebabkan kegagalan akses dan menghambat aktivitas pengguna. |
+| 5 | Performance Testing (Soak testing) | Average response time 16359ms |  | Rata-rata waktu respons yang mencapai 16.359 ms dapat menyebabkan sistem terasa lambat saat digunakan dalam jangka waktu pengujian yang berkelanjutan. |
+| 6 | UAT | Pada pengecekan input mandatory (*) meskipun description tidak diisi namun tetap bisa Create | UAT-CL-05 | Ticket dapat dibuat tanpa Description sehingga informasi permasalahan dari Client tidak lengkap. Hal ini dapat menyulitkan Staff dalam memahami dan menangani Ticket. |
+| 7 | UAT | Sistem menampilkan informasi kegagalan penyimpanan "Please enter a valid value. The field is incomplete or has an invalid date". Namun begitu, saat pengisian mandays dibuat minus tetap dapat tersimpan | UAT-MG-11 | Mandays bernilai negatif tetap dapat disimpan sehingga data estimasi waktu pengerjaan menjadi tidak valid dan berpotensi menyebabkan kesalahan dalam perencanaan serta pemantauan SLA. |
 
-Secara keseluruhan, pengujian menunjukkan bahwa sebagian besar fungsi yang diuji dapat berjalan sesuai skenario. Namun, masih terdapat beberapa ketidaksesuaian fungsional dan kendala kinerja yang perlu menjadi perhatian dalam evaluasi kualitas Continuum – Support Ticketing System.
+Temuan-temuan tersebut akan disampaikan kepada pihak pengembang untuk ditindaklanjuti.
 
-## 9. Rekomendasi
+## 7. Rekomendasi Perbaikan
 
-Berdasarkan hasil dan temuan pengujian, rekomendasi yang diberikan adalah:
+Berdasarkan hasil Black-Box Testing, Performance Testing, dan User Acceptance Testing (UAT), berikut rekomendasi perbaikan yang dapat dilakukan:
 
-1. Memperbaiki validasi Description pada proses pembuatan Ticket agar Ticket tidak dapat disimpan ketika field wajib tersebut kosong.
-2. Memperbaiki validasi penugasan Ticket agar pemilihan Staff dan pengisian data SLA mengikuti aturan yang ditentukan.
-3. Memastikan Mandays tidak menerima nilai negatif dan mengevaluasi kemungkinan pengisian otomatis berdasarkan tanggal pengerjaan.
-4. Melakukan evaluasi terhadap response time pada skenario Performance Testing yang memperoleh status FAIL.
-5. Mengevaluasi kapasitas aplikasi dalam menangani peningkatan pengguna virtual, khususnya pada Spike Testing.
-6. Memeriksa kembali satuan throughput pada laporan JMeter agar interpretasi hasil pengukuran akurat.
+| No. | Test Case ID | Rekomendasi Perbaikan |
+|---|---|---|
+| 1 | TC-CL-BB-05 | Menambahkan validasi wajib pada field **Description** agar Client tidak dapat menyimpan Ticket sebelum mengisi deskripsi permasalahan. |
+| 2 | TC-MNG-BB-11 | Menambahkan validasi wajib pada penugasan Ticket agar Manager harus memilih Staff, mengisi Target Closing Date, dan menentukan Mandays sebelum menyimpan perubahan. |
+| 3 | TC-PTS-004 | Melakukan optimasi proses login dan komunikasi antara Portal dan Admin, termasuk mengevaluasi query database, pemrosesan aplikasi, serta penggunaan resource server untuk mengurangi waktu respons. |
+| 4 | TC-PTS-006 | Melakukan optimasi kapasitas server dan pengelolaan request secara bersamaan, termasuk pengaturan koneksi database dan mekanisme antrean agar sistem tetap dapat melayani lonjakan pengguna. |
+| 5 | PTS-008 | Melakukan evaluasi performa aplikasi selama beban berjalan dalam waktu lama, termasuk pemantauan penggunaan CPU, RAM, koneksi database, dan kemungkinan memory leak untuk mengurangi waktu respons. |
+| 6 | UAT-CL-05 | Memastikan field **Description** memiliki validasi mandatory di sisi aplikasi dan server sehingga Ticket tidak dapat dibuat apabila deskripsi belum diisi. |
+| 7 | UAT-MG-11 | Menambahkan validasi Mandays agar hanya menerima nilai positif sesuai kebutuhan sistem. Selain itu, Mandays sebaiknya dihitung otomatis berdasarkan tanggal awal dan Target Closing Date jika memang menjadi ketentuan proses bisnis. |
 
-## 10. [Test Script](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Script/Black-Box%20Testing) dan [Test Evidence](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Evidence)
+### Catatan Perbaikan
+
+Beberapa temuan dari pengujian berbeda menunjukkan masalah yang berkaitan:
+
+1. **TC-CL-BB-05 dan UAT-CL-05:** Keduanya menunjukkan bahwa validasi wajib pada field Description belum berjalan dengan baik.
+2. **TC-MNG-BB-11 dan UAT-MG-11:** Keduanya berkaitan dengan validasi data penugasan dan Mandays.
+
+Oleh karena itu, perbaikan sebaiknya difokuskan pada validasi input Ticket, validasi penugasan dan SLA, serta optimasi performa aplikasi agar sistem dapat berjalan lebih stabil dan sesuai kebutuhan pengguna.
+
+## 8. [Test Script](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Script/Black-Box%20Testing) dan [Test Evidence](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Evidence)
 
 Bukti pelaksanaan pengujian disimpan sebagai bagian dari dokumentasi proyek, meliputi:
 
