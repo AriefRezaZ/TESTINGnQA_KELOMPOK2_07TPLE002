@@ -60,7 +60,7 @@ Jenis pengujian yang dilaksanakan:
 
 ### 5.1 Automation White-Box Testing
 
-White-Box Testing dilakukan menggunakan PHPUnit untuk memeriksa logika internal program pada bagian source code yang menjadi objek pengujian.
+**White-Box Testing dilakukan menggunakan PHPUnit untuk memeriksa logika internal program pada bagian source code yang menjadi objek pengujian.**
 
 Pengujian mencakup model, autentikasi, middleware, hak akses, dan komponen antarmuka aplikasi.
 
@@ -84,7 +84,7 @@ Pengujian mencakup model, autentikasi, middleware, hak akses, dan komponen antar
 
 ### 5.2 Automation Black-Box Testing
 
-Automation Black-Box Testing dilakukan menggunakan Selenium untuk memverifikasi fungsi aplikasi melalui antarmuka browser berdasarkan Test Scenario dan Test Case.
+**Automation Black-Box Testing dilakukan menggunakan Selenium untuk memverifikasi fungsi aplikasi melalui antarmuka browser berdasarkan Test Scenario dan Test Case.**
 
 Pengujian mencakup alur penggunaan aplikasi berdasarkan role Client, Staff, dan Manager.
 
@@ -101,9 +101,7 @@ Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujia
 
 ### 5.3 Performance Testing
 
-Performance Testing dilakukan menggunakan Apache JMeter untuk mengukur waktu respons aplikasi pada skenario pengujian yang telah ditentukan.
-
-Pengujian terdiri dari Baseline Testing dan beberapa jenis pengujian performa, seperti Stress Testing, Spike Testing, Soak Testing, dan Volume Testing.
+**Performance Testing dilakukan menggunakan Apache JMeter untuk mengukur waktu respons aplikasi pada skenario pengujian yang telah ditentukan. Pengujian terdiri dari Baseline Testing dan beberapa jenis pengujian performa, seperti Stress Testing, Spike Testing, Soak Testing, dan Volume Testing.**
 
 **Rekapitulasi hasil pengujian:**
 
@@ -116,7 +114,7 @@ Pengujian terdiri dari Baseline Testing dan beberapa jenis pengujian performa, s
 
 ### 5.4 User Acceptance Testing (UAT)
 
-UAT dilakukan untuk mengevaluasi kesesuaian fungsi dan alur penggunaan aplikasi berdasarkan kebutuhan serta ekspektasi pengguna.
+**UAT dilakukan untuk mengevaluasi kesesuaian fungsi dan alur penggunaan aplikasi berdasarkan kebutuhan serta ekspektasi pengguna.**
 
 Pengujian melibatkan aktivitas Client, Staff, dan Manager.
 
@@ -131,16 +129,16 @@ Pengujian melibatkan aktivitas Client, Staff, dan Manager.
 
 ## 6. Rekap dan Temuan Pengujian
 
-Rekapitulasi Keseluruhan Hasil Pengujian
+**Rekapitulasi Keseluruhan Hasil Pengujian**
 
-| Jenis Pengujian | Tools | PASS | FAIL | N/A / Not Run / Belum Dicantumkan |
+| Jenis Pengujian | Tools | PASS | FAIL | N/A / Not Run |
 |---|---|---:|---:|---:|
 | White-Box Testing | PHPUnit | 100 | 0 | 0 |
 | Black-Box Testing | Selenium | 31 | 2 | 2 |
 | Performance Testing | Apache JMeter | 6 | 3 | 0 |
 | UAT | UAT Test Scenario | 31 | 2 | 2 |
 
-Berdasarkan hasil pengujian, ditemukan beberapa bug atau defect sebagai berikut:
+**Berdasarkan hasil pengujian, ditemukan beberapa bug atau defect sebagai berikut:**
 
 | No. | Sumber Pengujian | Temuan | Test Case ID | Dampak |
 |---|---|---|---|---|
@@ -148,7 +146,7 @@ Berdasarkan hasil pengujian, ditemukan beberapa bug atau defect sebagai berikut:
 | 2 | BlackBox Testing | Sistem masih mengizinkan penyimpanan Ticket tanpa memilih Staff dan tanpa mengisi Target Closing Date serta Mandays sesuai skenario pengujian. | TC-MNG-BB-11 | Data penugasan dan SLA dapat tersimpan dalam kondisi yang tidak sesuai dengan kebutuhan pengujian. |
 | 3 | Performance Testing (Load testing) | Respon time rata2 halaman portal login ke login admin = 10144ms. Error Rate 0%, Throughput 0,93sec | TC-PTS-004 | Waktu respons yang mencapai 10.144 ms dapat membuat pengguna harus menunggu lebih lama saat mengakses halaman, sehingga menghambat kelancaran operasional. |  
 | 4 | Performance Testing (Spike testing) | Pada percobaan 50 user serentak error rate 0%. Pada percobaan 100 user serentak error rate 100% | TC-PTS-006  | Sistem tidak mampu menangani lonjakan hingga 100 pengguna secara bersamaan, sehingga berisiko menyebabkan kegagalan akses dan menghambat aktivitas pengguna. |
-| 5 | Performance Testing (Soak testing) | Average response time 16359ms |  | Rata-rata waktu respons yang mencapai 16.359 ms dapat menyebabkan sistem terasa lambat saat digunakan dalam jangka waktu pengujian yang berkelanjutan. |
+| 5 | Performance Testing (Soak testing) | Average response time 16359ms | TC-PTS-008 | Rata-rata waktu respons yang mencapai 16.359 ms dapat menyebabkan sistem terasa lambat saat digunakan dalam jangka waktu pengujian yang berkelanjutan. |
 | 6 | UAT | Pada pengecekan input mandatory (*) meskipun description tidak diisi namun tetap bisa Create | UAT-CL-05 | Ticket dapat dibuat tanpa Description sehingga informasi permasalahan dari Client tidak lengkap. Hal ini dapat menyulitkan Staff dalam memahami dan menangani Ticket. |
 | 7 | UAT | Sistem menampilkan informasi kegagalan penyimpanan "Please enter a valid value. The field is incomplete or has an invalid date". Namun begitu, saat pengisian mandays dibuat minus tetap dapat tersimpan | UAT-MG-11 | Mandays bernilai negatif tetap dapat disimpan sehingga data estimasi waktu pengerjaan menjadi tidak valid dan berpotensi menyebabkan kesalahan dalam perencanaan serta pemantauan SLA. |
 
@@ -156,7 +154,7 @@ Temuan-temuan tersebut akan disampaikan kepada pihak pengembang untuk ditindakla
 
 ## 7. Rekomendasi Perbaikan
 
-Berdasarkan hasil Black-Box Testing, Performance Testing, dan User Acceptance Testing (UAT), berikut rekomendasi perbaikan yang dapat dilakukan:
+**Berdasarkan hasil Black-Box Testing, Performance Testing, dan User Acceptance Testing (UAT), berikut rekomendasi perbaikan yang dapat dilakukan:**
 
 | No. | Test Case ID | Rekomendasi Perbaikan |
 |---|---|---|
@@ -164,13 +162,13 @@ Berdasarkan hasil Black-Box Testing, Performance Testing, dan User Acceptance Te
 | 2 | TC-MNG-BB-11 | Menambahkan validasi wajib pada penugasan Ticket agar Manager harus memilih Staff, mengisi Target Closing Date, dan menentukan Mandays sebelum menyimpan perubahan. |
 | 3 | TC-PTS-004 | Melakukan optimasi proses login dan komunikasi antara Portal dan Admin, termasuk mengevaluasi query database, pemrosesan aplikasi, serta penggunaan resource server untuk mengurangi waktu respons. |
 | 4 | TC-PTS-006 | Melakukan optimasi kapasitas server dan pengelolaan request secara bersamaan, termasuk pengaturan koneksi database dan mekanisme antrean agar sistem tetap dapat melayani lonjakan pengguna. |
-| 5 | PTS-008 | Melakukan evaluasi performa aplikasi selama beban berjalan dalam waktu lama, termasuk pemantauan penggunaan CPU, RAM, koneksi database, dan kemungkinan memory leak untuk mengurangi waktu respons. |
+| 5 | TC-PTS-008 | Melakukan evaluasi performa aplikasi selama beban berjalan dalam waktu lama, termasuk pemantauan penggunaan CPU, RAM, koneksi database, dan kemungkinan memory leak untuk mengurangi waktu respons. |
 | 6 | UAT-CL-05 | Memastikan field **Description** memiliki validasi mandatory di sisi aplikasi dan server sehingga Ticket tidak dapat dibuat apabila deskripsi belum diisi. |
 | 7 | UAT-MG-11 | Menambahkan validasi Mandays agar hanya menerima nilai positif sesuai kebutuhan sistem. Selain itu, Mandays sebaiknya dihitung otomatis berdasarkan tanggal awal dan Target Closing Date jika memang menjadi ketentuan proses bisnis. |
 
 ### Catatan Perbaikan
 
-Beberapa temuan dari pengujian berbeda menunjukkan masalah yang berkaitan:
+**Beberapa temuan dari pengujian berbeda menunjukkan masalah yang berkaitan:**
 
 1. **TC-CL-BB-05 dan UAT-CL-05:** Keduanya menunjukkan bahwa validasi wajib pada field Description belum berjalan dengan baik.
 2. **TC-MNG-BB-11 dan UAT-MG-11:** Keduanya berkaitan dengan validasi data penugasan dan Mandays.
@@ -179,7 +177,7 @@ Oleh karena itu, perbaikan sebaiknya difokuskan pada validasi input Ticket, vali
 
 ## 8. [Test Script](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Script/Black-Box%20Testing) dan [Test Evidence](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Evidence)
 
-Bukti pelaksanaan pengujian disimpan sebagai bagian dari dokumentasi proyek, meliputi:
+**Bukti pelaksanaan pengujian disimpan sebagai bagian dari dokumentasi proyek, meliputi:**
 
 1. **White-Box Testing:** Test Script dan screenshot hasil eksekusi PHPUnit.
 2. **Black-Box Testing:** Test Script dan screenshot hasil eksekusi Selenium.
