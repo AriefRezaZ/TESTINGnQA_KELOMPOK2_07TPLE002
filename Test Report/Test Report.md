@@ -78,7 +78,7 @@ Pengujian mencakup model, autentikasi, middleware, hak akses, dan komponen antar
 | Branch | 8 | PASS |
 | Branch, Condition | 21 | PASS |
 | Branch, Data Flow | 4 | PASS |
-| COndition | 10 | PASS |
+| C0ndition | 10 | PASS |
 | Loop | 3 | PASS |
 | Statement | 3 | PASS |
 | **Total** | **100** | **PASS** |
@@ -162,6 +162,7 @@ Pengujian melibatkan aktivitas Client, Staff, dan Manager.
 | **Total** | **8** | **PASS** |
 
 **Rekapitulasi hasil Security Testing**
+| Status | Jumlah |
 |---|---:|
 | PASS | 8 |
 | FAIL | 0 |
