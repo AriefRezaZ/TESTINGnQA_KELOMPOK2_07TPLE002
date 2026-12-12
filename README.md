@@ -67,7 +67,7 @@ Dokumentasi pengujian dikelola dalam repository ini agar seluruh aktivitas pengu
 | [Test Documentation](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Documentation) | Test Scenario, Test Case, Test Execution, Test Result, dan bukti pengujian. |
 | [Test Script](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Script) | Script pengujian otomatis untuk White-Box dan Black-Box Testing. |
 | [Test Evidence](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Evidence) | Bukti pelaksanaan pengujian. |
-| Test Report | Rekapitulasi hasil, analisis, defect, kesimpulan, dan rekomendasi pengujian. |
+| [Test Report](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Report/Test%20Report.md) | Rekapitulasi hasil, analisis, defect, kesimpulan, dan rekomendasi pengujian. |
 
 ---
 
