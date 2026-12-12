@@ -71,4 +71,44 @@ Dokumentasi pengujian dikelola dalam repository ini agar seluruh aktivitas pengu
 
 ---
 
+
+## Diagram Pengujian Aplikasi
+
+```mermaid
+flowchart TD
+    A([Start]) --> B[Landasan Teori<br/>Standar ISO QA & Testing]
+    B --> C[System Overview]
+    C --> D[Test Plan]
+
+    subgraph TDOC["Test Documentation"]
+        direction TB
+        E[Test Scenario] --> F[Test Case]
+        F --> G[Test Execution]
+        G --> H[Test Result]
+    end
+
+    D --> E
+    H --> I{Sesuai?}
+
+    I -->|Y| J[Status Pass]
+    I -->|N| K[Status Fail]
+
+    J --> L[Test Evidence]
+    L --> M[Test Report]
+
+    K --> N[Perbaikan bug]
+    N --> O[Regression Testing]
+    O --> P{Hasil}
+
+    P -->|Y| Q[Status Pass]
+    P -->|N| R[Status Fail]
+
+    R --> N
+    Q --> M
+
+    M --> S([End])
+
+    style TDOC fill:#dce9fa,stroke:#6699dd,stroke-width:1px
+```
+
 Repository ini menjadi pusat dokumentasi seluruh aktivitas Software Testing dan Quality Assurance pada **Continuum – Support Ticketing System**.
