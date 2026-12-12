@@ -198,11 +198,7 @@ Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 4. [**Test Evidence**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Evidence) – bukti pelaksanaan dan hasil pengujian.
 5. **Test Report** – ringkasan hasil, analisis, defect, kesimpulan, dan rekomendasi pengujian.
 
-## 12. Flowchart Pengujian
-
-   <img width="580" height="542" alt="Testing Flow drawio" src="https://github.com/user-attachments/assets/23a1aaaa-3666-44c6-b389-6fd4d64e4f24" />
-
-## 13. Flowchart Pengujian (Mermaid)
+## 12. Flowchart Pengujian (Mermaid)
 
 ```mermaid
 flowchart TD
