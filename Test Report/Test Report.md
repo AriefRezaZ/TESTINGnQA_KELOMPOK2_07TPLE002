@@ -64,7 +64,7 @@ Jenis pengujian yang dilaksanakan:
 
 ## 5. Hasil Pengujian
 
-### 5.1 Automation White-Box Testing
+### 5.1 [Automation White-Box Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20Automation%20Testing%20(whitebox).md)
 
 **White-Box Testing dilakukan menggunakan PHPUnit untuk memeriksa logika internal program pada bagian source code yang menjadi objek pengujian.**
 
@@ -92,7 +92,7 @@ Pengujian mencakup model, autentikasi, middleware, hak akses, dan komponen antar
 | **Total baris pengujian** | **100** |
 
 
-### 5.2 Automation Black-Box Testing
+### 5.2 [Automation Black-Box Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20Automation%20Testing%20-%20Blackbox%20.md)
 
 **Automation Black-Box Testing dilakukan menggunakan Selenium untuk memverifikasi fungsi aplikasi melalui antarmuka browser berdasarkan Test Scenario dan Test Case.**
 
@@ -109,7 +109,8 @@ Pengujian mencakup alur penggunaan aplikasi berdasarkan role Client, Staff, dan 
 
 Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujian dengan status FAIL. Dua baris berstatus N/A karena tidak dijalankan.
 
-### 5.3 Performance Testing
+### 5.3 [Performance Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20Performance%20Testings.md
+)
 
 **Performance Testing dilakukan menggunakan Apache JMeter untuk mengukur waktu respons aplikasi pada skenario pengujian yang telah ditentukan. Pengujian terdiri dari Baseline Testing dan beberapa jenis pengujian performa, seperti Stress Testing, Spike Testing, Soak Testing, dan Volume Testing.**
 
@@ -122,7 +123,8 @@ Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujia
 | N/A | 0 |
 | **Total** | **9** |
 
-### 5.4 API Testing
+### 5.4 [API Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20API%20Testing.md
+)
 
 **API Testing dijalankan melalui postman, namun berdasarkan pemeriksaan struktur routing dan source code aplikasi Continuum, tidak ditemukan REST API internal yang menjadi objek pengujian. Oleh karena itu, API Testing tidak dilaksanakan**
 
@@ -135,7 +137,8 @@ Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujia
 | N/A | 10 |
 | **Total** | **10** |
 
-### 5.5 User Acceptance Testing (UAT)
+### 5.5 [User Acceptance Testing (UAT)](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20UAT.md
+)
 
 **UAT dilakukan untuk mengevaluasi kesesuaian fungsi dan alur penggunaan aplikasi berdasarkan kebutuhan serta ekspektasi pengguna.**
 
@@ -150,7 +153,8 @@ Pengujian melibatkan aktivitas Client, Staff, dan Manager.
 | N/A | 2 |
 | **Total baris pengujian** | **35** |
 
-### 5.6 Security Testing
+### 5.6 [Security Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20Security%20Testing.md
+)
 **Security Testing berfungsi untuk memastikan bahwa aplikasi terlindungi dari akses yang tidak sah, penyalahgunaan hak akses, serta ancaman keamanan yang dapat membahayakan sistem dan data pengguna.**
 
 | Teknik Pengujian | Jumlah Test | Hasil |
