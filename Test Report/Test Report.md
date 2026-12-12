@@ -109,8 +109,7 @@ Pengujian mencakup alur penggunaan aplikasi berdasarkan role Client, Staff, dan 
 
 Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujian dengan status FAIL. Dua baris berstatus N/A karena tidak dijalankan.
 
-### 5.3 [Performance Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20Performance%20Testings.md
-)
+### 5.3 [Performance Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20Performance%20Testings.md)
 
 **Performance Testing dilakukan menggunakan Apache JMeter untuk mengukur waktu respons aplikasi pada skenario pengujian yang telah ditentukan. Pengujian terdiri dari Baseline Testing dan beberapa jenis pengujian performa, seperti Stress Testing, Spike Testing, Soak Testing, dan Volume Testing.**
 
