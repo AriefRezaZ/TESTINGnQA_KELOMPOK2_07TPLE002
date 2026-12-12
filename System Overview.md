@@ -105,7 +105,7 @@ Dokumen ini menjadi dasar dalam mengidentifikasi fitur, role, hak akses, dan alu
 
 - [**Test Plan**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Plan/Test%20Plan.md) – perencanaan dan strategi pengujian.
 - [**Test Documentation**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Documentation) – dokumentasi Test Scenario, Test Case, Test Execution, dan Test Result.
-- [**Test Report**] – rekapitulasi hasil, analisis, defect, kesimpulan, dan rekomendasi pengujian.
+- [**Test Report**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Report/Test%20Report.md) – rekapitulasi hasil, analisis, defect, kesimpulan, dan rekomendasi pengujian.
 
 ---
 
