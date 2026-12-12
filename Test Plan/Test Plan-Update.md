@@ -188,7 +188,7 @@ Pengujian dinyatakan selesai apabila:
 
 Dokumen dan hasil yang dihasilkan selama proses pengujian meliputi:
 
-1. [**Test Plan**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Plan/Test%20Plan.md) – dokumen perencanaan pengujian.
+1. [**Test Plan**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Plan/Test%20Plan-Update.md) – dokumen perencanaan pengujian.
 2. [**Test Documentation**](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/tree/main/Test%20Documentation), yang mencakup:
    - Test Scenario.
    - Test Case.
