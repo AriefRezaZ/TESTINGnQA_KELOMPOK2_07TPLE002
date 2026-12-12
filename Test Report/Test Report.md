@@ -7,7 +7,7 @@ Dokumen Test Report ini berisi hasil pelaksanaan Software Testing dan Quality As
 
 Pengujian dilakukan untuk mengevaluasi kesesuaian fungsi aplikasi, hak akses berdasarkan role, logika internal program, serta kinerja aplikasi pada kondisi pengujian yang telah ditentukan.
 
-Pengujian mencakup Functional Testing melalui White-Box Testing dan Black-Box Testing, Non-Functional Testing melalui Performance Testing (load, spike, soak, volume Testing) serta User Acceptance Testing (UAT).
+Pengujian mencakup Functional Testing melalui White-Box Testing dan Black-Box Testing, Non-Functional Testing melalui Performance Testing (load, spike, soak, volume Testing), API Testing, User Acceptance Testing (UAT) dan Security Testing.
 
 Laporan ini menyajikan hasil eksekusi pengujian, temuan atau defect, analisis hasil, dan kesimpulan berdasarkan pengujian yang telah dilaksanakan.
 
@@ -26,6 +26,7 @@ Laporan ini menyajikan hasil eksekusi pengujian, temuan atau defect, analisis ha
 | Programming Language Selenium | Python 3.13.2 |
 | Performance Testing Tool | Apache JMeter |
 | API Testing Tool | Postman |
+| Security Testing Tool | PHPUnit |
 
 ## 3. Ruang Lingkup Pengujian
 
@@ -44,6 +45,7 @@ Jenis pengujian yang dilaksanakan:
 3. **Performance Testing:** mengukur waktu respons aplikasi dan mengevaluasi kinerja aplikasi ketika menerima beban pengguna virtual secara bersamaan menggunakan Apache JMeter 
 4. **API Testing:**  menguji komunikasi dan pertukaran data melalui Application Programming Interface (API)
 5. **User Acceptance Testing (UAT):** mengevaluasi kesesuaian aplikasi dengan kebutuhan dan ekspektasi pengguna.
+6. **Security Testing:** memastikan bahwa aplikasi terlindungi dari akses yang tidak sah, penyalahgunaan hak akses, serta ancaman keamanan yang dapat membahayakan sistem dan data pengguna.
 
 ## 4. Lingkungan dan Tools Pengujian
 
@@ -58,6 +60,7 @@ Jenis pengujian yang dilaksanakan:
 | Black-Box Testing | Selenium |
 | Performance Testing | Apache JMeter |
 | API Testing | Postman |
+| Security Testing Tool | PHPUnit |
 
 ## 5. Hasil Pengujian
 
@@ -69,11 +72,15 @@ Pengujian mencakup model, autentikasi, middleware, hak akses, dan komponen antar
 
 **Ringkasan Hasil Pengujian:**
 
-| File Pengujian | Jumlah Test | Hasil |
+| Teknik Pengujian | Jumlah Test | Hasil |
 |---|---:|---|
-| AccessAndUiWhiteboxTest.php | 22 | PASS |
-| TicketModelsWhiteboxTest.php | 27 | PASS |
-| Basis Path Test Script.php | 51 | PASS |
+| Basis Path Testing | 51 | PASS |
+| Branch | 8 | PASS |
+| Branch, Condition | 21 | PASS |
+| Branch, Data Flow | 4 | PASS |
+| COndition | 10 | PASS |
+| Loop | 3 | PASS |
+| Statement | 3 | PASS |
 | **Total** | **100** | **PASS** |
 
 
@@ -143,6 +150,25 @@ Pengujian melibatkan aktivitas Client, Staff, dan Manager.
 | N/A | 2 |
 | **Total baris pengujian** | **35** |
 
+### 5.6 Security Testing
+**Security Testing berfungsi untuk memastikan bahwa aplikasi terlindungi dari akses yang tidak sah, penyalahgunaan hak akses, serta ancaman keamanan yang dapat membahayakan sistem dan data pengguna.**
+
+| Teknik Pengujian | Jumlah Test | Hasil |
+|---|---:|---|
+| Authentication | 1 | PASS |
+| Authentication / Authorization | 2 | PASS |
+| Authorization | 4 | PASS |
+| Authorization / Confidentiality | 1 | PASS |
+| **Total** | **8** | **PASS** |
+
+**Rekapitulasi hasil Security Testing**
+|---|---:|
+| PASS | 8 |
+| FAIL | 0 |
+| N/A | 0 |
+| **Total baris pengujian** | **8** |
+
+
 ## 6. Rekap dan Temuan Pengujian
 
 **Rekapitulasi Keseluruhan Hasil Pengujian**
@@ -154,6 +180,7 @@ Pengujian melibatkan aktivitas Client, Staff, dan Manager.
 | Performance Testing | Apache JMeter | 6 | 3 | 0 |
 | API Testing | Postman | 0 | 0 | 10 |
 | UAT | UAT Test Scenario | 31 | 2 | 2 |
+| Security Testing | PHPUnit | 8 | 0 | 0 |
 
 **Berdasarkan hasil pengujian, ditemukan beberapa bug atau defect sebagai berikut:**
 
@@ -201,6 +228,7 @@ Oleh karena itu, perbaikan sebaiknya difokuskan pada validasi input Ticket, vali
 3. **Performance Testing Testing:** screenshot hasil pengujian Apache JMeter.
 4. **API Testing:** screenshot hasil pencarian awal REST API.
 5. **UAT:** screenshot hasil pengujian dan User Feedback.
+6. **Security Testing** screenshoot hasil pengujian dan hasil eksekusi PHPUnit.
 
 Seluruh evidence dan dokumentasi pengujian disimpan dalam repository GitHub proyek.
 
