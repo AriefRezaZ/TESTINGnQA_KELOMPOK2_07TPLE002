@@ -224,19 +224,10 @@ flowchart TD
     I -->|N| K[Status Fail]
 
     J --> L[Test Evidence]
+    K --> L
+
     L --> M[Test Report]
-
-    K --> N[Perbaikan bug]
-    N --> O[Regression Testing]
-    O --> P{Hasil}
-
-    P -->|Y| Q[Status Pass]
-    P -->|N| R[Status Fail]
-
-    R --> N
-    Q --> M
-
-    M --> S([End])
+    M --> N([End])
 
     style TDOC fill:#dce9fa,stroke:#6699dd,stroke-width:1px
 ```
