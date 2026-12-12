@@ -123,8 +123,7 @@ Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujia
 | N/A | 0 |
 | **Total** | **9** |
 
-### 5.4 [API Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20API%20Testing.md
-)
+### 5.4 [API Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20API%20Testing.md)
 
 **API Testing dijalankan melalui postman, namun berdasarkan pemeriksaan struktur routing dan source code aplikasi Continuum, tidak ditemukan REST API internal yang menjadi objek pengujian. Oleh karena itu, API Testing tidak dilaksanakan**
 
@@ -137,8 +136,7 @@ Dari 35 baris pengujian, terdapat 31 pengujian dengan status PASS dan 2 pengujia
 | N/A | 10 |
 | **Total** | **10** |
 
-### 5.5 [User Acceptance Testing (UAT)](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20UAT.md
-)
+### 5.5 [User Acceptance Testing (UAT)](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20UAT.md)
 
 **UAT dilakukan untuk mengevaluasi kesesuaian fungsi dan alur penggunaan aplikasi berdasarkan kebutuhan serta ekspektasi pengguna.**
 
@@ -153,8 +151,7 @@ Pengujian melibatkan aktivitas Client, Staff, dan Manager.
 | N/A | 2 |
 | **Total baris pengujian** | **35** |
 
-### 5.6 [Security Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20Security%20Testing.md
-)
+### 5.6 [Security Testing](https://github.com/AriefRezaZ/TESTINGnQA_KELOMPOK2_07TPLE002/blob/main/Test%20Documentation/Test%20Documentation%20-%20Security%20Testing.md)
 **Security Testing berfungsi untuk memastikan bahwa aplikasi terlindungi dari akses yang tidak sah, penyalahgunaan hak akses, serta ancaman keamanan yang dapat membahayakan sistem dan data pengguna.**
 
 | Teknik Pengujian | Jumlah Test | Hasil |
